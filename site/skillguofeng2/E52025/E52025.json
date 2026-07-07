@@ -1,0 +1,315 @@
+{
+  "skeleton": {
+    "hash": "xicmuaDYofqViSEHrVWVIhB4DBM",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "y": -110,
+      "scaleX": 0.4,
+      "scaleY": 0.4
+    },
+    {
+      "name": "a2_buff",
+      "parent": "root",
+      "y": 232.12,
+      "scaleX": 2.8744,
+      "scaleY": 2.8744
+    },
+    {
+      "name": "buff_loop",
+      "parent": "a2_buff"
+    }
+  ],
+  "slots": [
+    {
+      "name": "tx/hudun_buff_00000",
+      "bone": "buff_loop"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "tx/hudun_buff_00000": {
+          "tx/hudun_buff_00000": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00001": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00002": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00003": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00004": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00005": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00006": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00007": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00008": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00009": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00010": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00011": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00012": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00013": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00014": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00015": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00016": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00017": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00018": {
+            "width": 256,
+            "height": 256
+          },
+          "tx/hudun_buff_00019": {
+            "width": 256,
+            "height": 256
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action1": {
+      "slots": {
+        "tx/hudun_buff_00000": {
+          "attachment": [
+            {
+              "name": "tx/hudun_buff_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "tx/hudun_buff_00001"
+            },
+            {
+              "time": 0.1333,
+              "name": "tx/hudun_buff_00002"
+            },
+            {
+              "time": 0.2,
+              "name": "tx/hudun_buff_00003"
+            },
+            {
+              "time": 0.2667,
+              "name": "tx/hudun_buff_00004"
+            },
+            {
+              "time": 0.3333,
+              "name": "tx/hudun_buff_00005"
+            },
+            {
+              "time": 0.4,
+              "name": "tx/hudun_buff_00006"
+            },
+            {
+              "time": 0.4667,
+              "name": "tx/hudun_buff_00007"
+            },
+            {
+              "time": 0.5333,
+              "name": "tx/hudun_buff_00008"
+            },
+            {
+              "time": 0.6,
+              "name": "tx/hudun_buff_00009"
+            },
+            {
+              "time": 0.6667,
+              "name": "tx/hudun_buff_00010"
+            },
+            {
+              "time": 0.7333,
+              "name": "tx/hudun_buff_00011"
+            },
+            {
+              "time": 0.8,
+              "name": "tx/hudun_buff_00012"
+            },
+            {
+              "time": 0.8667,
+              "name": "tx/hudun_buff_00013"
+            },
+            {
+              "time": 0.9333,
+              "name": "tx/hudun_buff_00014"
+            },
+            {
+              "time": 1,
+              "name": "tx/hudun_buff_00015"
+            },
+            {
+              "time": 1.0667,
+              "name": "tx/hudun_buff_00016"
+            },
+            {
+              "time": 1.1333,
+              "name": "tx/hudun_buff_00017"
+            },
+            {
+              "time": 1.2,
+              "name": "tx/hudun_buff_00018"
+            },
+            {
+              "time": 1.2667,
+              "name": "tx/hudun_buff_00019"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "buff_loop": {
+          "scale": [
+            {
+              "x": 0.641,
+              "y": 0.641
+            },
+            {
+              "time": 0.2
+            }
+          ]
+        }
+      }
+    },
+    "action2": {
+      "slots": {
+        "tx/hudun_buff_00000": {
+          "attachment": [
+            {
+              "name": "tx/hudun_buff_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "tx/hudun_buff_00001"
+            },
+            {
+              "time": 0.1333,
+              "name": "tx/hudun_buff_00002"
+            },
+            {
+              "time": 0.2,
+              "name": "tx/hudun_buff_00003"
+            },
+            {
+              "time": 0.2667,
+              "name": "tx/hudun_buff_00004"
+            },
+            {
+              "time": 0.3333,
+              "name": "tx/hudun_buff_00005"
+            },
+            {
+              "time": 0.4,
+              "name": "tx/hudun_buff_00006"
+            },
+            {
+              "time": 0.4667,
+              "name": "tx/hudun_buff_00007"
+            },
+            {
+              "time": 0.5333,
+              "name": "tx/hudun_buff_00008"
+            },
+            {
+              "time": 0.6,
+              "name": "tx/hudun_buff_00009"
+            },
+            {
+              "time": 0.6667,
+              "name": "tx/hudun_buff_00010"
+            },
+            {
+              "time": 0.7333,
+              "name": "tx/hudun_buff_00011"
+            },
+            {
+              "time": 0.8,
+              "name": "tx/hudun_buff_00012"
+            },
+            {
+              "time": 0.8667,
+              "name": "tx/hudun_buff_00013"
+            },
+            {
+              "time": 0.9333,
+              "name": "tx/hudun_buff_00014"
+            },
+            {
+              "time": 1,
+              "name": "tx/hudun_buff_00015"
+            },
+            {
+              "time": 1.0667,
+              "name": "tx/hudun_buff_00016"
+            },
+            {
+              "time": 1.1333,
+              "name": "tx/hudun_buff_00017"
+            },
+            {
+              "time": 1.2,
+              "name": "tx/hudun_buff_00018"
+            },
+            {
+              "time": 1.2667,
+              "name": "tx/hudun_buff_00019"
+            },
+            {
+              "time": 1.3,
+              "name": "tx/hudun_buff_00019"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

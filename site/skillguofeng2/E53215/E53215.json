@@ -1,0 +1,385 @@
+{
+  "skeleton": {
+    "hash": "q86na+JsQjFO3ZWNKv/smFSINYU",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "dishangdu_15",
+      "parent": "root"
+    },
+    {
+      "name": "粒子",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "dishangdu_15",
+      "bone": "dishangdu_15"
+    },
+    {
+      "name": "lizi_17",
+      "bone": "粒子",
+      "attachment": "lizi_39"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "dishangdu_15": {
+          "dishangdu_15": {
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_17": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_19": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_21": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_23": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_25": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_27": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_29": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_31": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_33": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_35": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_37": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_39": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_41": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_43": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_45": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_47": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_49": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_51": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          },
+          "dishangdu_53": {
+            "y": 0.5,
+            "width": 293,
+            "height": 369
+          }
+        },
+        "lizi_17": {
+          "lizi_17": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_19": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_21": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_23": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_25": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_27": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_29": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_31": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_33": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_35": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_37": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_39": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          },
+          "lizi_41": {
+            "y": 0.5,
+            "width": 203,
+            "height": 423
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {}
+  },
+  "animations": {
+    "action": {
+      "slots": {
+        "dishangdu_15": {
+          "color": [
+            {
+              "time": 1.1333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.4,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "dishangdu_15"
+            },
+            {
+              "time": 0.0667,
+              "name": "dishangdu_17"
+            },
+            {
+              "time": 0.1333,
+              "name": "dishangdu_19"
+            },
+            {
+              "time": 0.2,
+              "name": "dishangdu_21"
+            },
+            {
+              "time": 0.2667,
+              "name": "dishangdu_23"
+            },
+            {
+              "time": 0.3333,
+              "name": "dishangdu_25"
+            },
+            {
+              "time": 0.4,
+              "name": "dishangdu_27"
+            },
+            {
+              "time": 0.4667,
+              "name": "dishangdu_29"
+            },
+            {
+              "time": 0.5333,
+              "name": "dishangdu_31"
+            },
+            {
+              "time": 0.6,
+              "name": "dishangdu_33"
+            },
+            {
+              "time": 0.6667,
+              "name": "dishangdu_35"
+            },
+            {
+              "time": 0.7333,
+              "name": "dishangdu_37"
+            },
+            {
+              "time": 0.8,
+              "name": "dishangdu_39"
+            },
+            {
+              "time": 0.8667,
+              "name": "dishangdu_41"
+            },
+            {
+              "time": 0.9333,
+              "name": "dishangdu_43"
+            },
+            {
+              "time": 1,
+              "name": "dishangdu_45"
+            },
+            {
+              "time": 1.0667,
+              "name": "dishangdu_47"
+            },
+            {
+              "time": 1.1333,
+              "name": "dishangdu_49"
+            },
+            {
+              "time": 1.2,
+              "name": "dishangdu_51"
+            },
+            {
+              "time": 1.2667,
+              "name": "dishangdu_53"
+            },
+            {
+              "time": 1.4,
+              "name": null
+            }
+          ]
+        },
+        "lizi_17": {
+          "attachment": [
+            {
+              "time": 0.1,
+              "name": "lizi_17"
+            },
+            {
+              "time": 0.2333,
+              "name": "lizi_19"
+            },
+            {
+              "time": 0.3333,
+              "name": "lizi_21"
+            },
+            {
+              "time": 0.4333,
+              "name": "lizi_23"
+            },
+            {
+              "time": 0.5333,
+              "name": "lizi_25"
+            },
+            {
+              "time": 0.6333,
+              "name": "lizi_27"
+            },
+            {
+              "time": 0.7333,
+              "name": "lizi_29"
+            },
+            {
+              "time": 0.8333,
+              "name": "lizi_31"
+            },
+            {
+              "time": 0.9333,
+              "name": "lizi_33"
+            },
+            {
+              "time": 1.0333,
+              "name": "lizi_35"
+            },
+            {
+              "time": 1.1333,
+              "name": "lizi_37"
+            },
+            {
+              "time": 1.2333,
+              "name": "lizi_39"
+            },
+            {
+              "time": 1.3333,
+              "name": "lizi_41"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "scale": [
+            {
+              "x": 1.3,
+              "y": 1.3
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.5333,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

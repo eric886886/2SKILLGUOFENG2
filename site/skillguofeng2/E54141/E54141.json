@@ -1,0 +1,233 @@
+{
+  "skeleton": {
+    "hash": "M2LPiJ1KzKsf+78zR3oNv92WBVQ",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "x": 25,
+      "y": -125,
+      "scaleX": 0.4,
+      "scaleY": 0.4
+    },
+    {
+      "name": "dun",
+      "parent": "root"
+    },
+    {
+      "name": "d1",
+      "parent": "dun",
+      "x": 243.85,
+      "y": 249.43,
+      "scaleX": 4.6517,
+      "scaleY": 4.6517
+    }
+  ],
+  "slots": [
+    {
+      "name": "buff/water_sheild_00000",
+      "bone": "d1"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "buff/water_sheild_00000": {
+          "buff/water_sheild_00000": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00001": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00002": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00003": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00004": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00005": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00006": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00007": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00008": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00009": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00010": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00011": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00012": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00013": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00014": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00015": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00016": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00017": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00018": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          },
+          "buff/water_sheild_00019": {
+            "x": -54.72,
+            "width": 128,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "buff/water_sheild_00000": {
+          "attachment": [
+            {
+              "name": "buff/water_sheild_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "buff/water_sheild_00001"
+            },
+            {
+              "time": 0.1333,
+              "name": "buff/water_sheild_00002"
+            },
+            {
+              "time": 0.2,
+              "name": "buff/water_sheild_00003"
+            },
+            {
+              "time": 0.2667,
+              "name": "buff/water_sheild_00004"
+            },
+            {
+              "time": 0.3333,
+              "name": "buff/water_sheild_00005"
+            },
+            {
+              "time": 0.4,
+              "name": "buff/water_sheild_00006"
+            },
+            {
+              "time": 0.4667,
+              "name": "buff/water_sheild_00007"
+            },
+            {
+              "time": 0.5333,
+              "name": "buff/water_sheild_00008"
+            },
+            {
+              "time": 0.6,
+              "name": "buff/water_sheild_00009"
+            },
+            {
+              "time": 0.6667,
+              "name": "buff/water_sheild_00010"
+            },
+            {
+              "time": 0.7333,
+              "name": "buff/water_sheild_00011"
+            },
+            {
+              "time": 0.8,
+              "name": "buff/water_sheild_00012"
+            },
+            {
+              "time": 0.8667,
+              "name": "buff/water_sheild_00013"
+            },
+            {
+              "time": 0.9333,
+              "name": "buff/water_sheild_00014"
+            },
+            {
+              "time": 1,
+              "name": "buff/water_sheild_00015"
+            },
+            {
+              "time": 1.0667,
+              "name": "buff/water_sheild_00016"
+            },
+            {
+              "time": 1.1333,
+              "name": "buff/water_sheild_00017"
+            },
+            {
+              "time": 1.2,
+              "name": "buff/water_sheild_00018"
+            },
+            {
+              "time": 1.2667,
+              "name": "buff/water_sheild_00019"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

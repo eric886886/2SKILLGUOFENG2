@@ -1,0 +1,135 @@
+{
+  "skeleton": {
+    "hash": "Hk3ZEkvPf0yBMi6tSJAco2/pNVk",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "hit",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_hit_00000",
+      "bone": "hit"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_hit_00000": {
+          "A_hit_00000": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00001": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00002": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00003": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00004": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00005": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00006": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00007": {
+            "width": 300,
+            "height": 300
+          },
+          "A_hit_00008": {
+            "width": 300,
+            "height": 300
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "A_hit_00000": {
+          "attachment": [
+            {
+              "name": "A_hit_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_hit_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_hit_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "A_hit_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_hit_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_hit_00005"
+            },
+            {
+              "time": 0.2,
+              "name": "A_hit_00006"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_hit_00007"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_hit_00008"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "hit": {
+          "scale": [
+            {
+              "x": 1.925,
+              "y": 1.925
+            }
+          ]
+        },
+        "root": {
+          "scale": [
+            {
+              "x": 0.5,
+              "y": 0.5
+            }
+          ]
+        }
+      }
+    }
+  }
+}

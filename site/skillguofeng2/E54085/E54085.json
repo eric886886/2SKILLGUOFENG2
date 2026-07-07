@@ -1,0 +1,89 @@
+{
+  "skeleton": {
+    "hash": "L1u/OzX63W1k7huoDVi1Ywc3B1M",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_tx_baodian_00028",
+      "bone": "root"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_tx_baodian_00028": {
+          "A_tx_baodian_00028": {
+            "width": 242,
+            "height": 432
+          },
+          "A_tx_baodian_00029": {
+            "width": 242,
+            "height": 432
+          },
+          "A_tx_baodian_00030": {
+            "width": 242,
+            "height": 432
+          },
+          "A_tx_baodian_00031": {
+            "width": 242,
+            "height": 432
+          },
+          "A_tx_baodian_00032": {
+            "width": 242,
+            "height": 432
+          },
+          "A_tx_baodian_00033": {
+            "width": 242,
+            "height": 432
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "A_tx_baodian_00028": {
+          "attachment": [
+            {
+              "name": "A_tx_baodian_00028"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_tx_baodian_00029"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_tx_baodian_00030"
+            },
+            {
+              "time": 0.1,
+              "name": "A_tx_baodian_00031"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_tx_baodian_00032"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_tx_baodian_00033"
+            },
+            {
+              "time": 0.2,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

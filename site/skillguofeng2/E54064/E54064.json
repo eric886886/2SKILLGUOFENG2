@@ -1,0 +1,142 @@
+{
+  "skeleton": {
+    "hash": "zyD8qkMWGQTpNCbKbUP7WJdH36g",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "y": 75
+    },
+    {
+      "name": "普攻/tb_zidan_p/tb_zidan_p_000",
+      "parent": "root",
+      "rotation": -90,
+      "color": "ff0000ff"
+    }
+  ],
+  "slots": [
+    {
+      "name": "普攻/tb_zidan_p/tb_zidan_p_000",
+      "bone": "普攻/tb_zidan_p/tb_zidan_p_000",
+      "attachment": "普攻/tb_zidan_p/tb_zidan_p_000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "普攻/tb_zidan_p/tb_zidan_p_000": {
+          "普攻/tb_zidan_p/tb_zidan_p_000": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_001": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_002": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_003": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_004": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_005": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_006": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_007": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_008": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_009": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_010": {
+            "width": 1000,
+            "height": 1000
+          },
+          "普攻/tb_zidan_p/tb_zidan_p_011": {
+            "width": 1000,
+            "height": 1000
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "普攻/tb_zidan_p/tb_zidan_p_000": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_001"
+            },
+            {
+              "time": 0.0667,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_002"
+            },
+            {
+              "time": 0.1333,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_003"
+            },
+            {
+              "time": 0.1667,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_004"
+            },
+            {
+              "time": 0.2,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_005"
+            },
+            {
+              "time": 0.2333,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_006"
+            },
+            {
+              "time": 0.3,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_007"
+            },
+            {
+              "time": 0.3333,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_008"
+            },
+            {
+              "time": 0.3667,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_009"
+            },
+            {
+              "time": 0.4,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_010"
+            },
+            {
+              "time": 0.4667,
+              "name": "普攻/tb_zidan_p/tb_zidan_p_011"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

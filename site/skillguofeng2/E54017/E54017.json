@@ -1,0 +1,176 @@
+{
+  "skeleton": {
+    "hash": "oAUjaAB5Fgykk5bsk7VkkBtOrvM",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "pgsj_34",
+      "parent": "root",
+      "y": 106.57
+    }
+  ],
+  "slots": [
+    {
+      "name": "pgsj_34",
+      "bone": "pgsj_34",
+      "attachment": "pgsj_34"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "pgsj_34": {
+          "pgsj_34": {
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_36": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_38": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_40": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_42": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_44": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_46": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_48": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_50": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_52": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_54": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          },
+          "pgsj_56": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 359,
+            "height": 295
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "pgsj_34": {
+          "color": [
+            {
+              "time": 0.7333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.9,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "pgsj_36"
+            },
+            {
+              "time": 0.1333,
+              "name": "pgsj_38"
+            },
+            {
+              "time": 0.2,
+              "name": "pgsj_40"
+            },
+            {
+              "time": 0.2667,
+              "name": "pgsj_42"
+            },
+            {
+              "time": 0.3333,
+              "name": "pgsj_44"
+            },
+            {
+              "time": 0.4,
+              "name": "pgsj_46"
+            },
+            {
+              "time": 0.4667,
+              "name": "pgsj_48"
+            },
+            {
+              "time": 0.5333,
+              "name": "pgsj_50"
+            },
+            {
+              "time": 0.6,
+              "name": "pgsj_52"
+            },
+            {
+              "time": 0.6667,
+              "name": "pgsj_54"
+            },
+            {
+              "time": 0.7333,
+              "name": "pgsj_56"
+            },
+            {
+              "time": 0.8,
+              "name": null
+            },
+            {
+              "time": 0.9,
+              "name": "pgsj_56"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

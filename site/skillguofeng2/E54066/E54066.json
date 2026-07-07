@@ -1,0 +1,320 @@
+{
+  "skeleton": {
+    "hash": "a6xomWx1Wd8+3VbK7VOk1TfBb6E",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.1,
+      "scaleY": 0.1
+    },
+    {
+      "name": "大招/tb_shifa_down_s/tb_shifa_down_s_000",
+      "parent": "root",
+      "x": -0.42,
+      "y": 0.59,
+      "scaleX": 9.9285,
+      "scaleY": 9.9285,
+      "color": "ff0000ff"
+    }
+  ],
+  "slots": [
+    {
+      "name": "大招/tb_shifa_down_s/tb_shifa_down_s_000",
+      "bone": "大招/tb_shifa_down_s/tb_shifa_down_s_000",
+      "attachment": "大招/tb_shifa_down_s/tb_shifa_down_s_000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "大招/tb_shifa_down_s/tb_shifa_down_s_000": {
+          "大招/tb_shifa_down_s/tb_shifa_down_s_000": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_001": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_002": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_003": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_004": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_005": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_006": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_007": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_008": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_009": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_010": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_011": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_012": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_013": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_014": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_015": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_016": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_017": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_018": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_019": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_020": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_021": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_022": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_023": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_024": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_025": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          },
+          "大招/tb_shifa_down_s/tb_shifa_down_s_026": {
+            "x": -5.27,
+            "y": 147.61,
+            "width": 1000,
+            "height": 1000
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "大招/tb_shifa_down_s/tb_shifa_down_s_000": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_001"
+            },
+            {
+              "time": 0.1333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_002"
+            },
+            {
+              "time": 0.2,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_003"
+            },
+            {
+              "time": 0.2667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_004"
+            },
+            {
+              "time": 0.3333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_005"
+            },
+            {
+              "time": 0.4,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_006"
+            },
+            {
+              "time": 0.4667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_007"
+            },
+            {
+              "time": 0.5333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_008"
+            },
+            {
+              "time": 0.6,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_009"
+            },
+            {
+              "time": 0.6667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_010"
+            },
+            {
+              "time": 0.7333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_011"
+            },
+            {
+              "time": 0.8,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_012"
+            },
+            {
+              "time": 0.8667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_013"
+            },
+            {
+              "time": 0.9333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_014"
+            },
+            {
+              "time": 1,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_015"
+            },
+            {
+              "time": 1.0667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_016"
+            },
+            {
+              "time": 1.1333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_017"
+            },
+            {
+              "time": 1.2,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_018"
+            },
+            {
+              "time": 1.2667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_019"
+            },
+            {
+              "time": 1.3333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_020"
+            },
+            {
+              "time": 1.4,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_021"
+            },
+            {
+              "time": 1.4667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_022"
+            },
+            {
+              "time": 1.5333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_023"
+            },
+            {
+              "time": 1.6,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_024"
+            },
+            {
+              "time": 1.6667,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_025"
+            },
+            {
+              "time": 1.7333,
+              "name": "大招/tb_shifa_down_s/tb_shifa_down_s_026"
+            },
+            {
+              "time": 1.8,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

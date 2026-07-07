@@ -1,0 +1,115 @@
+{
+  "skeleton": {
+    "hash": "Z+AaUmvKKhy8L30FEJF2WQ5o0+U",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "lssj_00",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "lssj_00",
+      "bone": "lssj_00",
+      "attachment": "lssj_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "lssj_00": {
+          "lssj_00": {
+            "width": 388,
+            "height": 392
+          },
+          "lssj_02": {
+            "x": 0.5,
+            "width": 388,
+            "height": 392
+          },
+          "lssj_04": {
+            "x": 0.5,
+            "width": 388,
+            "height": 392
+          },
+          "lssj_06": {
+            "x": 0.5,
+            "width": 388,
+            "height": 392
+          },
+          "lssj_08": {
+            "x": 0.5,
+            "width": 388,
+            "height": 392
+          },
+          "lssj_10": {
+            "x": 0.5,
+            "width": 388,
+            "height": 392
+          },
+          "lssj_12": {
+            "x": 0.5,
+            "width": 388,
+            "height": 392
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "lssj_00": {
+          "color": [
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "lssj_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "lssj_04"
+            },
+            {
+              "time": 0.2,
+              "name": "lssj_06"
+            },
+            {
+              "time": 0.2667,
+              "name": "lssj_08"
+            },
+            {
+              "time": 0.3333,
+              "name": "lssj_10"
+            },
+            {
+              "time": 0.4,
+              "name": "lssj_12"
+            },
+            {
+              "time": 0.4667,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

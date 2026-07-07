@@ -1,0 +1,111 @@
+{
+  "skeleton": {
+    "hash": "Db6x5RH1147WXT6K8wKeZ0SaJ+A",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "zhangguolaopgsj_00",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "zhangguolaopgsj_00",
+      "bone": "zhangguolaopgsj_00",
+      "attachment": "zhangguolaopgsj_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "zhangguolaopgsj_00": {
+          "zhangguolaopgsj_00": {
+            "width": 395,
+            "height": 365
+          },
+          "zhangguolaopgsj_02": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 395,
+            "height": 365
+          },
+          "zhangguolaopgsj_04": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 395,
+            "height": 365
+          },
+          "zhangguolaopgsj_06": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 395,
+            "height": 365
+          },
+          "zhangguolaopgsj_08": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 395,
+            "height": 365
+          },
+          "zhangguolaopgsj_10": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 395,
+            "height": 365
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "zhangguolaopgsj_00": {
+          "color": [
+            {
+              "time": 0.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "zhangguolaopgsj_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "zhangguolaopgsj_04"
+            },
+            {
+              "time": 0.2,
+              "name": "zhangguolaopgsj_06"
+            },
+            {
+              "time": 0.2667,
+              "name": "zhangguolaopgsj_08"
+            },
+            {
+              "time": 0.3333,
+              "name": "zhangguolaopgsj_10"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

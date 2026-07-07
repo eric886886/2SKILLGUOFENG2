@@ -1,0 +1,90 @@
+
+E54072.png
+size: 540,561
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+atk_02/buff02/buff02_000
+  rotate: false
+  xy: 271, 468
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_001
+  rotate: false
+  xy: 2, 281
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_002
+  rotate: false
+  xy: 271, 375
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_003
+  rotate: false
+  xy: 2, 188
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_004
+  rotate: false
+  xy: 271, 282
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_005
+  rotate: false
+  xy: 2, 95
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_006
+  rotate: false
+  xy: 271, 189
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_007
+  rotate: false
+  xy: 2, 2
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_008
+  rotate: false
+  xy: 271, 96
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_009
+  rotate: false
+  xy: 2, 467
+  size: 267, 92
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_010
+  rotate: false
+  xy: 271, 3
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1
+atk_02/buff02/buff02_011
+  rotate: false
+  xy: 2, 374
+  size: 267, 91
+  orig: 600, 600
+  offset: 162, 165
+  index: -1

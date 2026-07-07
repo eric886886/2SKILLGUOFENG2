@@ -1,0 +1,251 @@
+{
+  "skeleton": {
+    "hash": "qMm+yxgDUH7y+/sOaanKllrOhLw",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "penmo_00",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "penmo_00",
+      "bone": "penmo_00",
+      "attachment": "penmo_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "penmo_00": {
+          "penmo_00": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_02": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_04": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_06": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_08": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_10": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_12": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_14": {
+            "width": 1,
+            "height": 1
+          },
+          "penmo_16": {
+            "width": 1,
+            "height": 1
+          },
+          "penmo_18": {
+            "width": 1,
+            "height": 1
+          },
+          "penmo_20": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_22": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_24": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_26": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_28": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_30": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_32": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_34": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_36": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_38": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_40": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_42": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_44": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_46": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_48": {
+            "width": 338,
+            "height": 316
+          },
+          "penmo_50": {
+            "width": 338,
+            "height": 316
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "penmo_00": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "penmo_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "penmo_04"
+            },
+            {
+              "time": 0.2,
+              "name": "penmo_06"
+            },
+            {
+              "time": 0.2667,
+              "name": "penmo_08"
+            },
+            {
+              "time": 0.3333,
+              "name": "penmo_10"
+            },
+            {
+              "time": 0.4,
+              "name": "penmo_12"
+            },
+            {
+              "time": 0.4667,
+              "name": "penmo_14"
+            },
+            {
+              "time": 0.5333,
+              "name": "penmo_16"
+            },
+            {
+              "time": 0.6,
+              "name": "penmo_18"
+            },
+            {
+              "time": 0.6667,
+              "name": "penmo_20"
+            },
+            {
+              "time": 0.7333,
+              "name": "penmo_22"
+            },
+            {
+              "time": 0.8,
+              "name": "penmo_24"
+            },
+            {
+              "time": 0.8667,
+              "name": "penmo_26"
+            },
+            {
+              "time": 0.9333,
+              "name": "penmo_28"
+            },
+            {
+              "time": 1,
+              "name": "penmo_30"
+            },
+            {
+              "time": 1.0667,
+              "name": "penmo_32"
+            },
+            {
+              "time": 1.1333,
+              "name": "penmo_34"
+            },
+            {
+              "time": 1.2,
+              "name": "penmo_36"
+            },
+            {
+              "time": 1.2667,
+              "name": "penmo_38"
+            },
+            {
+              "time": 1.3333,
+              "name": "penmo_40"
+            },
+            {
+              "time": 1.4,
+              "name": "penmo_42"
+            },
+            {
+              "time": 1.4667,
+              "name": "penmo_44"
+            },
+            {
+              "time": 1.5333,
+              "name": "penmo_46"
+            },
+            {
+              "time": 1.6,
+              "name": "penmo_48"
+            },
+            {
+              "time": 1.6667,
+              "name": "penmo_50"
+            },
+            {
+              "time": 1.7,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+﻿folder,status,gif,frames,duration_seconds,message
+E54058,ok,E54058_action.gif,12,0.8,
+E54060,ok,E54060_action.gif,24,1.5333,
+E54061,ok,E54061_action.gif,12,0.6667,
+E54062,ok,E54062_action.gif,24,1.5333,
+E54063,ok,E54063_action1.gif,15,1.0,
+E54063,ok,E54063_action2.gif,20,1.3,
+E54063,ok,E54063_action3.gif,10,0.6333,
+E54064,ok,E54064_action.gif,8,0.5,
+E54065,ok,E54065_action.gif,5,0.3333,
+E54066,ok,E54066_action.gif,27,1.8,
+E54067,ok,E54067_action1.gif,11,0.6667,
+E54067,ok,E54067_action2.gif,6,0.4,
+E54068,failed,,,,'xy'

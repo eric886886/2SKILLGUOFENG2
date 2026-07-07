@@ -1,0 +1,111 @@
+{
+  "skeleton": {
+    "hash": "tF9JSN6WhIHU3/8gdfqQb0URcFQ",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "zhanjisj_00",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "zhanjisj_00",
+      "bone": "zhanjisj_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "zhanjisj_00": {
+          "zhanjisj_00": {
+            "width": 420,
+            "height": 420
+          },
+          "zhanjisj_02": {
+            "width": 420,
+            "height": 420
+          },
+          "zhanjisj_04": {
+            "width": 420,
+            "height": 420
+          },
+          "zhanjisj_06": {
+            "width": 420,
+            "height": 420
+          },
+          "zhanjisj_07": {
+            "width": 420,
+            "height": 420
+          },
+          "zhanjisj_08": {
+            "width": 420,
+            "height": 420
+          },
+          "zhanjisj_10": {
+            "width": 420,
+            "height": 420
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "zhanjisj_00": {
+          "attachment": [
+            {
+              "name": "zhanjisj_00"
+            },
+            {
+              "time": 0.0667,
+              "name": "zhanjisj_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "zhanjisj_04"
+            },
+            {
+              "time": 0.2,
+              "name": "zhanjisj_06"
+            },
+            {
+              "time": 0.2667,
+              "name": "zhanjisj_07"
+            },
+            {
+              "time": 0.3333,
+              "name": "zhanjisj_08"
+            },
+            {
+              "time": 0.4,
+              "name": "zhanjisj_10"
+            },
+            {
+              "time": 0.4333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "zhanjisj_00": {
+          "scale": [
+            {
+              "x": 1.3,
+              "y": 1.3
+            }
+          ]
+        }
+      }
+    }
+  }
+}

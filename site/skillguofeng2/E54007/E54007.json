@@ -1,0 +1,191 @@
+{
+  "skeleton": {
+    "hash": "EVJoOxqyTpatk9TpdICGoj43M84",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "quanjisj_15",
+      "parent": "root"
+    },
+    {
+      "name": "quanji2",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "quanjisj_15",
+      "bone": "quanjisj_15"
+    },
+    {
+      "name": "quanjisj_16",
+      "bone": "quanji2",
+      "attachment": "quanjisj_23"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "quanjisj_15": {
+          "quanjisj_15": {
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_17": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_19": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_21": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_23": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          }
+        },
+        "quanjisj_16": {
+          "quanjisj_15": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_17": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_19": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_21": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          },
+          "quanjisj_23": {
+            "x": 0.5,
+            "width": 273,
+            "height": 274
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "quanjisj_15": {
+          "attachment": [
+            {
+              "name": "quanjisj_15"
+            },
+            {
+              "time": 0.0333,
+              "name": "quanjisj_17"
+            },
+            {
+              "time": 0.1,
+              "name": "quanjisj_19"
+            },
+            {
+              "time": 0.1667,
+              "name": "quanjisj_21"
+            },
+            {
+              "time": 0.2333,
+              "name": "quanjisj_23"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        },
+        "quanjisj_16": {
+          "attachment": [
+            {
+              "time": 0.1667,
+              "name": "quanjisj_15"
+            },
+            {
+              "time": 0.2333,
+              "name": "quanjisj_17"
+            },
+            {
+              "time": 0.3,
+              "name": "quanjisj_19"
+            },
+            {
+              "time": 0.3667,
+              "name": "quanjisj_21"
+            },
+            {
+              "time": 0.4333,
+              "name": "quanjisj_23"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "quanji2": {
+          "translate": [
+            {
+              "time": 0.1667,
+              "x": 66.51,
+              "y": 48.77
+            }
+          ]
+        }
+      }
+    },
+    "action1": {
+      "slots": {
+        "quanjisj_15": {
+          "attachment": [
+            {
+              "name": "quanjisj_15"
+            },
+            {
+              "time": 0.0333,
+              "name": "quanjisj_17"
+            },
+            {
+              "time": 0.1,
+              "name": "quanjisj_19"
+            },
+            {
+              "time": 0.1667,
+              "name": "quanjisj_21"
+            },
+            {
+              "time": 0.2333,
+              "name": "quanjisj_23"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

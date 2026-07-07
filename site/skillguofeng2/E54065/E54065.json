@@ -1,0 +1,125 @@
+{
+  "skeleton": {
+    "hash": "MD5oNNCenDiplw56t87u3VH4+kI",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "y": 75
+    },
+    {
+      "name": "普攻/tb_baodian_p/tb_baodian_p_014",
+      "parent": "root",
+      "color": "ff0000ff"
+    }
+  ],
+  "slots": [
+    {
+      "name": "普攻/tb_baodian_p/tb_baodian_p_014",
+      "bone": "普攻/tb_baodian_p/tb_baodian_p_014",
+      "attachment": "普攻/tb_baodian_p/tb_baodian_p_014"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "普攻/tb_baodian_p/tb_baodian_p_014": {
+          "普攻/tb_baodian_p/tb_baodian_p_014": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          },
+          "普攻/tb_baodian_p/tb_baodian_p_015": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          },
+          "普攻/tb_baodian_p/tb_baodian_p_016": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          },
+          "普攻/tb_baodian_p/tb_baodian_p_017": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          },
+          "普攻/tb_baodian_p/tb_baodian_p_018": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          },
+          "普攻/tb_baodian_p/tb_baodian_p_019": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          },
+          "普攻/tb_baodian_p/tb_baodian_p_020": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          },
+          "普攻/tb_baodian_p/tb_baodian_p_021": {
+            "x": -270.36,
+            "y": -24.12,
+            "width": 816,
+            "height": 1440
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "普攻/tb_baodian_p/tb_baodian_p_014": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "普攻/tb_baodian_p/tb_baodian_p_015"
+            },
+            {
+              "time": 0.1,
+              "name": "普攻/tb_baodian_p/tb_baodian_p_016"
+            },
+            {
+              "time": 0.1333,
+              "name": "普攻/tb_baodian_p/tb_baodian_p_017"
+            },
+            {
+              "time": 0.1667,
+              "name": "普攻/tb_baodian_p/tb_baodian_p_018"
+            },
+            {
+              "time": 0.2333,
+              "name": "普攻/tb_baodian_p/tb_baodian_p_019"
+            },
+            {
+              "time": 0.2667,
+              "name": "普攻/tb_baodian_p/tb_baodian_p_020"
+            },
+            {
+              "time": 0.3,
+              "name": "普攻/tb_baodian_p/tb_baodian_p_021"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

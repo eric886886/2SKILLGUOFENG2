@@ -1,0 +1,175 @@
+{
+  "skeleton": {
+    "hash": "GZkvfbSFQcU2Ze5tqmVDOpBU920",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "atk03/mihuobuff_s01/mihuobuff_s01_020",
+      "parent": "root",
+      "x": -1.17,
+      "y": -152.42
+    }
+  ],
+  "slots": [
+    {
+      "name": "atk03/mihuobuff_s01/mihuobuff_s01_020",
+      "bone": "atk03/mihuobuff_s01/mihuobuff_s01_020",
+      "attachment": "atk03/mihuobuff_s01/mihuobuff_s01_020"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "atk03/mihuobuff_s01/mihuobuff_s01_020": {
+          "atk03/mihuobuff_s01/mihuobuff_s01_020": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_021": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_022": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_023": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_024": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_025": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_026": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_027": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_028": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_029": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_030": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          },
+          "atk03/mihuobuff_s01/mihuobuff_s01_031": {
+            "x": 14.04,
+            "y": 153.42,
+            "width": 816,
+            "height": 1440
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "atk03/mihuobuff_s01/mihuobuff_s01_020": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_021"
+            },
+            {
+              "time": 0.1333,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_022"
+            },
+            {
+              "time": 0.2,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_023"
+            },
+            {
+              "time": 0.2667,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_024"
+            },
+            {
+              "time": 0.3333,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_025"
+            },
+            {
+              "time": 0.4,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_026"
+            },
+            {
+              "time": 0.4667,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_027"
+            },
+            {
+              "time": 0.5333,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_028"
+            },
+            {
+              "time": 0.6,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_029"
+            },
+            {
+              "time": 0.6667,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_030"
+            },
+            {
+              "time": 0.7333,
+              "name": "atk03/mihuobuff_s01/mihuobuff_s01_031"
+            },
+            {
+              "time": 0.8,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "atk03/mihuobuff_s01/mihuobuff_s01_020": {
+          "translate": [
+            {
+              "x": 0.53,
+              "y": 152.22
+            }
+          ]
+        }
+      }
+    }
+  }
+}

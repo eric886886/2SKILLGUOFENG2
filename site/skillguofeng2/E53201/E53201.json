@@ -1,0 +1,164 @@
+{
+  "skeleton": {
+    "hash": "I8Yxb0blHXLcTMi8Bbl9f/XPWe0",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "caoguojiu_tuci_00",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "caoguojiu_tuci_00",
+      "bone": "caoguojiu_tuci_00",
+      "attachment": "caoguojiu_tuci_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "caoguojiu_tuci_00": {
+          "caoguojiu_tuci_00": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_02": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_04": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_06": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_08": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_10": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_12": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_14": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_16": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_18": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_20": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          },
+          "caoguojiu_tuci_22": {
+            "x": 0.5,
+            "y": 130.91,
+            "width": 599,
+            "height": 336
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {}
+  },
+  "animations": {
+    "action": {
+      "slots": {
+        "caoguojiu_tuci_00": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "caoguojiu_tuci_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "caoguojiu_tuci_04"
+            },
+            {
+              "time": 0.2,
+              "name": "caoguojiu_tuci_08"
+            },
+            {
+              "time": 0.2667,
+              "name": "caoguojiu_tuci_10"
+            },
+            {
+              "time": 0.3333,
+              "name": "caoguojiu_tuci_12"
+            },
+            {
+              "time": 0.4,
+              "name": "caoguojiu_tuci_16"
+            },
+            {
+              "time": 0.4667,
+              "name": "caoguojiu_tuci_18"
+            },
+            {
+              "time": 0.5333,
+              "name": "caoguojiu_tuci_20"
+            },
+            {
+              "time": 0.6,
+              "name": "caoguojiu_tuci_22"
+            },
+            {
+              "time": 0.6333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "time": 0.1667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

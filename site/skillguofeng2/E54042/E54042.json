@@ -1,0 +1,131 @@
+{
+  "skeleton": {
+    "hash": "h0I7vk/sBgm916un2AqVaRs0aB0",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "yan_43",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "yan_43",
+      "bone": "yan_43"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "yan_43": {
+          "yan_43": {
+            "width": 310,
+            "height": 360
+          },
+          "yan_45": {
+            "width": 310,
+            "height": 360
+          },
+          "yan_47": {
+            "width": 310,
+            "height": 360
+          },
+          "yan_49": {
+            "width": 310,
+            "height": 360
+          },
+          "yan_51": {
+            "width": 310,
+            "height": 360
+          },
+          "yan_53": {
+            "width": 310,
+            "height": 360
+          },
+          "yan_55": {
+            "width": 310,
+            "height": 360
+          },
+          "yan_57": {
+            "width": 310,
+            "height": 360
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "yan_43": {
+          "color": [
+            {
+              "time": 0.3667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "yan_43"
+            },
+            {
+              "time": 0.0667,
+              "name": "yan_45"
+            },
+            {
+              "time": 0.1333,
+              "name": "yan_47"
+            },
+            {
+              "time": 0.2,
+              "name": "yan_49"
+            },
+            {
+              "time": 0.2667,
+              "name": "yan_51"
+            },
+            {
+              "time": 0.3333,
+              "name": "yan_53"
+            },
+            {
+              "time": 0.4,
+              "name": "yan_55"
+            },
+            {
+              "time": 0.4667,
+              "name": "yan_57"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "yan_43": {
+          "translate": [
+            {
+              "x": 251.71,
+              "y": -58.09
+            }
+          ],
+          "scale": [
+            {
+              "x": 2,
+              "y": 2
+            }
+          ]
+        }
+      }
+    }
+  }
+}

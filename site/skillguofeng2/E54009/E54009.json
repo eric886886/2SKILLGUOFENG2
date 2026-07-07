@@ -1,0 +1,290 @@
+{
+  "skeleton": {
+    "hash": "Jdlbmtd7NZWEZmmjoi3EFWMy1II",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "yanbao_45",
+      "parent": "root",
+      "y": 51.8
+    }
+  ],
+  "slots": [
+    {
+      "name": "yanbao_45",
+      "bone": "yanbao_45"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "yanbao_45": {
+          "yanbao_45": {
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_47": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_49": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_51": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_53": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_55": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_57": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_59": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_61": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_63": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_65": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_67": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_69": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_71": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_73": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_75": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_77": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_79": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_81": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_83": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_85": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_87": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_89": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          },
+          "yanbao_91": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 330,
+            "height": 230
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "yanbao_45": {
+          "color": [
+            {
+              "time": 1.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.5667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "yanbao_45"
+            },
+            {
+              "time": 0.0333,
+              "name": "yanbao_47"
+            },
+            {
+              "time": 0.1,
+              "name": "yanbao_49"
+            },
+            {
+              "time": 0.1667,
+              "name": "yanbao_51"
+            },
+            {
+              "time": 0.2333,
+              "name": "yanbao_53"
+            },
+            {
+              "time": 0.2667,
+              "name": "yanbao_55"
+            },
+            {
+              "time": 0.3333,
+              "name": "yanbao_57"
+            },
+            {
+              "time": 0.4,
+              "name": "yanbao_59"
+            },
+            {
+              "time": 0.4667,
+              "name": "yanbao_61"
+            },
+            {
+              "time": 0.5333,
+              "name": "yanbao_63"
+            },
+            {
+              "time": 0.6,
+              "name": "yanbao_65"
+            },
+            {
+              "time": 0.6667,
+              "name": "yanbao_67"
+            },
+            {
+              "time": 0.7333,
+              "name": "yanbao_69"
+            },
+            {
+              "time": 0.8,
+              "name": "yanbao_71"
+            },
+            {
+              "time": 0.8667,
+              "name": "yanbao_73"
+            },
+            {
+              "time": 0.9333,
+              "name": "yanbao_75"
+            },
+            {
+              "time": 1,
+              "name": "yanbao_77"
+            },
+            {
+              "time": 1.0667,
+              "name": "yanbao_79"
+            },
+            {
+              "time": 1.1333,
+              "name": "yanbao_81"
+            },
+            {
+              "time": 1.2,
+              "name": "yanbao_83"
+            },
+            {
+              "time": 1.2667,
+              "name": "yanbao_85"
+            },
+            {
+              "time": 1.3333,
+              "name": "yanbao_89"
+            },
+            {
+              "time": 1.4667,
+              "name": "yanbao_91"
+            },
+            {
+              "time": 1.5667,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}

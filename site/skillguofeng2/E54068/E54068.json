@@ -1,0 +1,350 @@
+{
+  "skeleton": {
+    "hash": "xQcTmPZACNw9kfihi/O6rMFZqSI",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.1,
+      "scaleY": 0.1
+    },
+    {
+      "name": "atk_01/baodian_p/baodian_p_000",
+      "parent": "root",
+      "x": -19.86,
+      "y": -3.6,
+      "scaleX": 8,
+      "scaleY": 8,
+      "color": "ff0000ff"
+    },
+    {
+      "name": "atk_02/baodian_s/baodian_s_000",
+      "parent": "root",
+      "x": 6.21,
+      "y": 192.48,
+      "scaleX": 8,
+      "scaleY": 8,
+      "color": "005cffff"
+    }
+  ],
+  "slots": [
+    {
+      "name": "atk_01/baodian_p/baodian_p_000",
+      "bone": "atk_01/baodian_p/baodian_p_000",
+      "attachment": "atk_01/baodian_p/baodian_p_000"
+    },
+    {
+      "name": "atk_02/baodian_s/baodian_s_000",
+      "bone": "atk_02/baodian_s/baodian_s_000",
+      "attachment": "atk_02/baodian_s/baodian_s_000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "atk_01/baodian_p/baodian_p_000": {
+          "atk_01/baodian_p/baodian_p_000": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_001": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_002": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_003": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_004": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_005": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_006": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_007": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_008": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_009": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_010": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_01/baodian_p/baodian_p_011": {
+            "x": 19.86,
+            "y": 3.6,
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        "atk_02/baodian_s/baodian_s_000": {
+          "atk_02/baodian_s/baodian_s_000": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_001": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_002": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_003": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_004": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_005": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_006": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_007": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_008": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_009": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_010": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          },
+          "atk_02/baodian_s/baodian_s_011": {
+            "x": 23.87,
+            "y": 3.35,
+            "width": 1000,
+            "height": 1000
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action1": {
+      "slots": {
+        "atk_01/baodian_p/baodian_p_000": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "atk_01/baodian_p/baodian_p_001"
+            },
+            {
+              "time": 0.1333,
+              "name": "atk_01/baodian_p/baodian_p_002"
+            },
+            {
+              "time": 0.2,
+              "name": "atk_01/baodian_p/baodian_p_003"
+            },
+            {
+              "time": 0.2667,
+              "name": "atk_01/baodian_p/baodian_p_004"
+            },
+            {
+              "time": 0.3333,
+              "name": "atk_01/baodian_p/baodian_p_005"
+            },
+            {
+              "time": 0.4,
+              "name": "atk_01/baodian_p/baodian_p_006"
+            },
+            {
+              "time": 0.4667,
+              "name": "atk_01/baodian_p/baodian_p_007"
+            },
+            {
+              "time": 0.5333,
+              "name": "atk_01/baodian_p/baodian_p_008"
+            },
+            {
+              "time": 0.6,
+              "name": "atk_01/baodian_p/baodian_p_009"
+            },
+            {
+              "time": 0.6667,
+              "name": "atk_01/baodian_p/baodian_p_010"
+            },
+            {
+              "time": 0.7333,
+              "name": "atk_01/baodian_p/baodian_p_011"
+            }
+          ]
+        },
+        "atk_02/baodian_s/baodian_s_000": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "atk_02/baodian_s/baodian_s_000": {
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        }
+      }
+    },
+    "action2": {
+      "slots": {
+        "atk_01/baodian_p/baodian_p_000": {
+          "attachment": [
+            {
+              "name": null
+            }
+          ]
+        },
+        "atk_02/baodian_s/baodian_s_000": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "atk_02/baodian_s/baodian_s_001"
+            },
+            {
+              "time": 0.1333,
+              "name": "atk_02/baodian_s/baodian_s_002"
+            },
+            {
+              "time": 0.2,
+              "name": "atk_02/baodian_s/baodian_s_003"
+            },
+            {
+              "time": 0.2667,
+              "name": "atk_02/baodian_s/baodian_s_004"
+            },
+            {
+              "time": 0.3333,
+              "name": "atk_02/baodian_s/baodian_s_005"
+            },
+            {
+              "time": 0.4,
+              "name": "atk_02/baodian_s/baodian_s_006"
+            },
+            {
+              "time": 0.4667,
+              "name": "atk_02/baodian_s/baodian_s_007"
+            },
+            {
+              "time": 0.5333,
+              "name": "atk_02/baodian_s/baodian_s_008"
+            },
+            {
+              "time": 0.6,
+              "name": "atk_02/baodian_s/baodian_s_009"
+            },
+            {
+              "time": 0.6667,
+              "name": "atk_02/baodian_s/baodian_s_010"
+            },
+            {
+              "time": 0.7333,
+              "name": "atk_02/baodian_s/baodian_s_011"
+            },
+            {
+              "time": 0.8,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "atk_02/baodian_s/baodian_s_000": {
+          "translate": [
+            {
+              "x": -5.17,
+              "y": -187.63
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        }
+      }
+    }
+  }
+}

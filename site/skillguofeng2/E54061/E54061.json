@@ -1,0 +1,168 @@
+{
+  "skeleton": {
+    "hash": "RhTWVNDXffVrGnY6wxICEotbgX4",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "atk03/shifa_dun_s02/shifa_dun_s02_010",
+      "parent": "root",
+      "scaleX": 8,
+      "scaleY": 8,
+      "color": "ff0000ff"
+    }
+  ],
+  "slots": [
+    {
+      "name": "atk03/shifa_dun_s02/shifa_dun_s02_010",
+      "bone": "atk03/shifa_dun_s02/shifa_dun_s02_010",
+      "attachment": "atk03/shifa_dun_s02/shifa_dun_s02_010"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "atk03/shifa_dun_s02/shifa_dun_s02_010": {
+          "atk03/shifa_dun_s02/shifa_dun_s02_010": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_011": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_012": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_013": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_014": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_015": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_016": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_017": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_018": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_019": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_020": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_021": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_022": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_023": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_024": {
+            "width": 800,
+            "height": 800
+          },
+          "atk03/shifa_dun_s02/shifa_dun_s02_025": {
+            "width": 800,
+            "height": 800
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "atk03/shifa_dun_s02/shifa_dun_s02_010": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_011"
+            },
+            {
+              "time": 0.1333,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_012"
+            },
+            {
+              "time": 0.2,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_013"
+            },
+            {
+              "time": 0.2667,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_014"
+            },
+            {
+              "time": 0.3333,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_015"
+            },
+            {
+              "time": 0.4,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_016"
+            },
+            {
+              "time": 0.4667,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_017"
+            },
+            {
+              "time": 0.5333,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_018"
+            },
+            {
+              "time": 0.6,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_019"
+            },
+            {
+              "time": 0.6667,
+              "name": "atk03/shifa_dun_s02/shifa_dun_s02_020"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "atk03/shifa_dun_s02/shifa_dun_s02_010": {
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        },
+        "root": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      }
+    }
+  }
+}

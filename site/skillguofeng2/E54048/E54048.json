@@ -1,0 +1,658 @@
+{
+  "skeleton": {
+    "hash": "CyUYOKP4kYKVunOkUcyDXSvQPng",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.15,
+      "scaleY": 0.15
+    },
+    {
+      "name": "dazhaotexiao/buff_dilie/buff_dilie_00000",
+      "parent": "root",
+      "x": -2.43,
+      "y": 5.67,
+      "scaleX": 6,
+      "scaleY": 6,
+      "color": "000000ff"
+    },
+    {
+      "name": "dazhaotexiao/baozha----xia/baozha----xia_00000",
+      "parent": "root",
+      "x": 718.44,
+      "y": -7.64,
+      "scaleX": 6,
+      "scaleY": 6
+    },
+    {
+      "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00000",
+      "parent": "root",
+      "x": 1.16,
+      "y": -103.72,
+      "scaleX": 6,
+      "scaleY": 6,
+      "color": "9100ffff"
+    },
+    {
+      "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000",
+      "parent": "root",
+      "x": -0.24,
+      "y": -19.65,
+      "scaleX": 6,
+      "scaleY": 6
+    }
+  ],
+  "slots": [
+    {
+      "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000",
+      "bone": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000"
+    },
+    {
+      "name": "dazhaotexiao/buff_dilie/buff_dilie_00000",
+      "bone": "dazhaotexiao/buff_dilie/buff_dilie_00000"
+    },
+    {
+      "name": "dazhaotexiao/baozha----xia/baozha----xia_00000",
+      "bone": "dazhaotexiao/baozha----xia/baozha----xia_00000"
+    },
+    {
+      "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00000",
+      "bone": "dazhaotexiao/buff_shangcen/buff_shangcen_00000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000": {
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_001": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_002": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_003": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_004": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_005": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_006": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_007": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_008": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          },
+          "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_009": {
+            "x": 1.24,
+            "y": 20.65,
+            "width": 500,
+            "height": 500
+          }
+        },
+        "dazhaotexiao/baozha----xia/baozha----xia_00000": {
+          "dazhaotexiao/baozha----xia/baozha----xia_00000": {
+            "x": 5.27,
+            "y": 8.64,
+            "width": 175,
+            "height": 100
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00001": {
+            "x": 3.69,
+            "y": 13.73,
+            "width": 190,
+            "height": 110
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00002": {
+            "x": 5.67,
+            "y": 13.78,
+            "width": 200,
+            "height": 110
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00003": {
+            "x": 9.18,
+            "y": 13.89,
+            "width": 205,
+            "height": 110
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00004": {
+            "x": 11.18,
+            "y": 14.81,
+            "width": 211,
+            "height": 112
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00005": {
+            "x": 11.07,
+            "y": 15.26,
+            "width": 215,
+            "height": 113
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00006": {
+            "x": 7.53,
+            "y": 13.75,
+            "width": 210,
+            "height": 110
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00007": {
+            "x": -8.52,
+            "y": 8.42,
+            "width": 184,
+            "height": 97
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00008": {
+            "x": -9.13,
+            "y": 7.83,
+            "width": 183,
+            "height": 96
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00009": {
+            "x": -10.45,
+            "y": 7.69,
+            "width": 180,
+            "height": 96
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00010": {
+            "x": -9.85,
+            "y": 8.2,
+            "width": 181,
+            "height": 95
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00011": {
+            "x": -7.21,
+            "y": 3.69,
+            "width": 178,
+            "height": 82
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00012": {
+            "x": -0.64,
+            "y": -0.94,
+            "width": 127,
+            "height": 65
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00013": {
+            "x": -0.86,
+            "y": -0.29,
+            "width": 125,
+            "height": 64
+          },
+          "dazhaotexiao/baozha----xia/baozha----xia_00014": {
+            "x": -0.85,
+            "y": -0.46,
+            "width": 123,
+            "height": 62
+          }
+        },
+        "dazhaotexiao/buff_dilie/buff_dilie_00000": {
+          "dazhaotexiao/buff_dilie/buff_dilie_00000": {
+            "x": 3.43,
+            "y": 123.07,
+            "width": 1000,
+            "height": 1000
+          }
+        },
+        "dazhaotexiao/buff_shangcen/buff_shangcen_00000": {
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00000": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          },
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00002": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          },
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00004": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          },
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00006": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          },
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00008": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          },
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00010": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          },
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00012": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          },
+          "dazhaotexiao/buff_shangcen/buff_shangcen_00014": {
+            "x": -0.16,
+            "y": 104.72,
+            "width": 1000,
+            "height": 1000
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "attack": {},
+    "back": {},
+    "camTrans": {},
+    "camTransEnd": {},
+    "hit": {},
+    "hit_num1": {},
+    "move": {},
+    "ready": {},
+    "shake_point": {}
+  },
+  "animations": {
+    "action1": {
+      "slots": {
+        "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000"
+            },
+            {
+              "time": 0.1,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_001"
+            },
+            {
+              "time": 0.1333,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_002"
+            },
+            {
+              "time": 0.1667,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_003"
+            },
+            {
+              "time": 0.2333,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_004"
+            },
+            {
+              "time": 0.2667,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_005"
+            },
+            {
+              "time": 0.3333,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_006"
+            },
+            {
+              "time": 0.3667,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_007"
+            },
+            {
+              "time": 0.4,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_008"
+            },
+            {
+              "time": 0.4667,
+              "name": "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_009"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "dazhaotexiao/pugong（）/baodian_p02/baodian_p02_000": {
+          "translate": [
+            {
+              "x": 1.89,
+              "y": 15.68
+            }
+          ]
+        }
+      }
+    },
+    "action2": {
+      "slots": {
+        "dazhaotexiao/buff_dilie/buff_dilie_00000": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffff00"
+            }
+          ]
+        },
+        "dazhaotexiao/buff_shangcen/buff_shangcen_00000": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.1,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00002"
+            },
+            {
+              "time": 0.1333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00004"
+            },
+            {
+              "time": 0.2,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00006"
+            },
+            {
+              "time": 0.2667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00008"
+            },
+            {
+              "time": 0.3333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00010"
+            },
+            {
+              "time": 0.4,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00012"
+            },
+            {
+              "time": 0.4667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00014"
+            },
+            {
+              "time": 0.5333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00000"
+            },
+            {
+              "time": 0.6,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00002"
+            },
+            {
+              "time": 0.6667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00004"
+            },
+            {
+              "time": 0.7333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00006"
+            },
+            {
+              "time": 0.8,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00008"
+            },
+            {
+              "time": 0.8667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00010"
+            },
+            {
+              "time": 0.9333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00012"
+            },
+            {
+              "time": 1,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00014"
+            },
+            {
+              "time": 1.0667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00000"
+            },
+            {
+              "time": 1.1333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00002"
+            },
+            {
+              "time": 1.2,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00004"
+            },
+            {
+              "time": 1.2667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00006"
+            },
+            {
+              "time": 1.3333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00008"
+            },
+            {
+              "time": 1.4,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00010"
+            },
+            {
+              "time": 1.4667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00012"
+            },
+            {
+              "time": 1.5333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00014"
+            },
+            {
+              "time": 1.6,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00000"
+            },
+            {
+              "time": 1.6667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00002"
+            },
+            {
+              "time": 1.7333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00004"
+            },
+            {
+              "time": 1.8,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00006"
+            },
+            {
+              "time": 1.8667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00008"
+            },
+            {
+              "time": 1.9333,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00010"
+            },
+            {
+              "time": 2,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00012"
+            },
+            {
+              "time": 2.0667,
+              "name": "dazhaotexiao/buff_shangcen/buff_shangcen_00014"
+            }
+          ]
+        },
+        "dazhaotexiao/baozha----xia/baozha----xia_00000": {
+          "attachment": [
+            {
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00001"
+            },
+            {
+              "time": 0.1333,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00002"
+            },
+            {
+              "time": 0.2,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00003"
+            },
+            {
+              "time": 0.2667,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00004"
+            },
+            {
+              "time": 0.3333,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00005"
+            },
+            {
+              "time": 0.4,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00006"
+            },
+            {
+              "time": 0.4667,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00007"
+            },
+            {
+              "time": 0.5333,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00008"
+            },
+            {
+              "time": 0.6,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00009"
+            },
+            {
+              "time": 0.6667,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00010"
+            },
+            {
+              "time": 0.7333,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00011"
+            },
+            {
+              "time": 0.8,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00012"
+            },
+            {
+              "time": 0.8667,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00013"
+            },
+            {
+              "time": 0.9333,
+              "name": "dazhaotexiao/baozha----xia/baozha----xia_00014"
+            },
+            {
+              "time": 1,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "dazhaotexiao/buff_shangcen/buff_shangcen_00000": {
+          "translate": [
+            {
+              "x": 83.56,
+              "y": 277.46
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.869,
+              "y": 0.869
+            }
+          ]
+        },
+        "dazhaotexiao/baozha----xia/baozha----xia_00000": {
+          "translate": [
+            {
+              "x": -634.16,
+              "y": -3.63
+            }
+          ],
+          "scale": [
+            {
+              "x": 4.295,
+              "y": 4.295
+            }
+          ]
+        },
+        "dazhaotexiao/buff_dilie/buff_dilie_00000": {
+          "translate": [
+            {
+              "x": 164.89,
+              "y": -4.76
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.848,
+              "y": 0.848
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "hit_num1"
+        },
+        {
+          "time": 0.1333,
+          "name": "hit"
+        },
+        {
+          "time": 0.2667,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

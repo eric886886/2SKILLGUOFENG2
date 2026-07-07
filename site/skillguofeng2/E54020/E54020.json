@@ -1,0 +1,238 @@
+{
+  "skeleton": {
+    "hash": "qYpIG9VqZ9JRaqvgiBgVzUYmuhs",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "beihouhua_08",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "beihouhua_08",
+      "bone": "beihouhua_08"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "beihouhua_08": {
+          "beihouhua_08": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_10": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_12": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_14": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_16": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_18": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_20": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_22": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_24": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_26": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_28": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_30": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_32": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_34": {
+            "width": 238,
+            "height": 234
+          },
+          "beihouhua_36": {
+            "width": 238,
+            "height": 234
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "attack": {},
+    "back": {},
+    "hit": {},
+    "move": {},
+    "ready": {},
+    "shake_point": {}
+  },
+  "animations": {
+    "action": {
+      "slots": {
+        "beihouhua_08": {
+          "color": [
+            {
+              "color": "ffffffbf"
+            },
+            {
+              "time": 1.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 1.4,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.4,
+              "name": "beihouhua_08"
+            },
+            {
+              "time": 0.4667,
+              "name": "beihouhua_10"
+            },
+            {
+              "time": 0.5333,
+              "name": "beihouhua_12"
+            },
+            {
+              "time": 0.6,
+              "name": "beihouhua_14"
+            },
+            {
+              "time": 0.6667,
+              "name": "beihouhua_16"
+            },
+            {
+              "time": 0.7333,
+              "name": "beihouhua_18"
+            },
+            {
+              "time": 0.8,
+              "name": "beihouhua_20"
+            },
+            {
+              "time": 0.8667,
+              "name": "beihouhua_22"
+            },
+            {
+              "time": 0.9333,
+              "name": "beihouhua_24"
+            },
+            {
+              "time": 1,
+              "name": "beihouhua_26"
+            },
+            {
+              "time": 1.0667,
+              "name": "beihouhua_28"
+            },
+            {
+              "time": 1.1333,
+              "name": "beihouhua_30"
+            },
+            {
+              "time": 1.2,
+              "name": "beihouhua_32"
+            },
+            {
+              "time": 1.2667,
+              "name": "beihouhua_34"
+            },
+            {
+              "time": 1.3333,
+              "name": "beihouhua_36"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "beihouhua_08": {
+          "translate": [
+            {
+              "x": 198.53,
+              "y": 1303.04,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 0.6333,
+              "x": 198.53,
+              "y": 1232.53,
+              "curve": 0.25,
+              "c3": 0.75
+            },
+            {
+              "time": 1.3333,
+              "x": 198.53,
+              "y": 1437.97
+            }
+          ],
+          "scale": [
+            {
+              "x": 6,
+              "y": 6
+            }
+          ]
+        },
+        "root": {
+          "scale": [
+            {
+              "x": 0.1,
+              "y": 0.1
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "ready"
+        },
+        {
+          "time": 1.3333,
+          "name": "attack"
+        },
+        {
+          "time": 2.6667,
+          "name": "hit"
+        },
+        {
+          "time": 2.6667,
+          "name": "shake_point"
+        }
+      ]
+    }
+  }
+}

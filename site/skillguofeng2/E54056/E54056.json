@@ -1,0 +1,178 @@
+{
+  "skeleton": {
+    "hash": "1GHYb0bgdFxjzHcHOZ1KCm4ECps",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.1,
+      "scaleY": 0.1
+    },
+    {
+      "name": "atk01/shouji_p01/shouji_p01037",
+      "parent": "root",
+      "scaleX": 8,
+      "scaleY": 8,
+      "color": "ff0000ff"
+    }
+  ],
+  "slots": [
+    {
+      "name": "atk01/shouji_p01/shouji_p01037",
+      "bone": "atk01/shouji_p01/shouji_p01037",
+      "attachment": "atk01/shouji_p01/shouji_p01037"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "atk01/shouji_p01/shouji_p01037": {
+          "atk01/shouji_p01/shouji_p01037": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01038": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01039": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01040": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01041": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01042": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01043": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01044": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01045": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01046": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01047": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01048": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01049": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01050": {
+            "width": 800,
+            "height": 800
+          },
+          "atk01/shouji_p01/shouji_p01051": {
+            "width": 800,
+            "height": 800
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "atk01/shouji_p01/shouji_p01037": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "atk01/shouji_p01/shouji_p01038"
+            },
+            {
+              "time": 0.1333,
+              "name": "atk01/shouji_p01/shouji_p01039"
+            },
+            {
+              "time": 0.2,
+              "name": "atk01/shouji_p01/shouji_p01040"
+            },
+            {
+              "time": 0.2667,
+              "name": "atk01/shouji_p01/shouji_p01041"
+            },
+            {
+              "time": 0.3333,
+              "name": "atk01/shouji_p01/shouji_p01042"
+            },
+            {
+              "time": 0.4,
+              "name": "atk01/shouji_p01/shouji_p01043"
+            },
+            {
+              "time": 0.4667,
+              "name": "atk01/shouji_p01/shouji_p01044"
+            },
+            {
+              "time": 0.5333,
+              "name": "atk01/shouji_p01/shouji_p01045"
+            },
+            {
+              "time": 0.6,
+              "name": "atk01/shouji_p01/shouji_p01046"
+            },
+            {
+              "time": 0.6667,
+              "name": "atk01/shouji_p01/shouji_p01047"
+            },
+            {
+              "time": 0.7333,
+              "name": "atk01/shouji_p01/shouji_p01048"
+            },
+            {
+              "time": 0.8,
+              "name": "atk01/shouji_p01/shouji_p01049"
+            },
+            {
+              "time": 0.8667,
+              "name": "atk01/shouji_p01/shouji_p01050"
+            },
+            {
+              "time": 0.9333,
+              "name": "atk01/shouji_p01/shouji_p01051"
+            },
+            {
+              "time": 1,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "atk01/shouji_p01/shouji_p01037": {
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        }
+      }
+    }
+  }
+}

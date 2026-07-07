@@ -1,0 +1,192 @@
+{
+  "skeleton": {
+    "hash": "qVzwWPoX0tQe2nV68tLLLCg0YrI",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "y": -100
+    },
+    {
+      "name": "huoxh_00",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "huoxh_00",
+      "bone": "huoxh_00",
+      "attachment": "huoxh_00"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "huoxh_00": {
+          "huoxh_00": {
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_02": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_04": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_06": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_08": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_10": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_12": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_14": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_16": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_18": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_20": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_22": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_24": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_26": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_28": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          },
+          "huoxh_30": {
+            "y": 0.5,
+            "width": 400,
+            "height": 450
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "huoxh_00": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "huoxh_02"
+            },
+            {
+              "time": 0.1333,
+              "name": "huoxh_04"
+            },
+            {
+              "time": 0.2,
+              "name": "huoxh_06"
+            },
+            {
+              "time": 0.2667,
+              "name": "huoxh_08"
+            },
+            {
+              "time": 0.3333,
+              "name": "huoxh_10"
+            },
+            {
+              "time": 0.4,
+              "name": "huoxh_12"
+            },
+            {
+              "time": 0.4667,
+              "name": "huoxh_14"
+            },
+            {
+              "time": 0.5333,
+              "name": "huoxh_16"
+            },
+            {
+              "time": 0.6,
+              "name": "huoxh_18"
+            },
+            {
+              "time": 0.6667,
+              "name": "huoxh_20"
+            },
+            {
+              "time": 0.7333,
+              "name": "huoxh_22"
+            },
+            {
+              "time": 0.8,
+              "name": "huoxh_24"
+            },
+            {
+              "time": 0.8667,
+              "name": "huoxh_26"
+            },
+            {
+              "time": 0.9333,
+              "name": "huoxh_28"
+            },
+            {
+              "time": 1,
+              "name": "huoxh_30"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "huoxh_00": {
+          "translate": [
+            {
+              "y": 70.64
+            }
+          ]
+        }
+      }
+    }
+  }
+}

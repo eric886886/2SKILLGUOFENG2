@@ -1,0 +1,455 @@
+{
+  "skeleton": {
+    "hash": "Rtv7jlKTMdDWdu7FcifgF27qN60",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "mabi",
+      "parent": "root",
+      "x": 24.82
+    },
+    {
+      "name": "mabi2",
+      "parent": "mabi",
+      "length": 92.47,
+      "rotation": 88.44,
+      "x": -103.04,
+      "y": -109.77,
+      "scaleX": 2.3829,
+      "scaleY": 2.3829
+    },
+    {
+      "name": "mabi3",
+      "parent": "mabi",
+      "length": 92.47,
+      "rotation": 88.44,
+      "x": 84.66,
+      "y": -114.88,
+      "scaleX": 2.3829,
+      "scaleY": 2.3829
+    },
+    {
+      "name": "lei",
+      "parent": "mabi",
+      "scaleX": 3.3434,
+      "scaleY": 3.3434
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_lightning_03_00000",
+      "bone": "mabi2"
+    },
+    {
+      "name": "A_lightning_03_0",
+      "bone": "mabi3"
+    },
+    {
+      "name": "A_thunder_y_00001",
+      "bone": "lei",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_lightning_03_00000": {
+          "A_lightning_03_00000": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00001": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00002": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00003": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00004": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00005": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00006": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00007": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00008": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00009": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00010": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00011": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          }
+        },
+        "A_thunder_y_00001": {
+          "A_thunder_y_00001": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00003": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00004": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00006": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00008": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00010": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00011": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00012": {
+            "width": 84,
+            "height": 84
+          },
+          "A_thunder_y_00013": {
+            "width": 84,
+            "height": 84
+          }
+        },
+        "A_lightning_03_0": {
+          "A_lightning_03_00000": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00001": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00002": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00003": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00004": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00005": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00006": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00007": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00008": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00009": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00010": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          },
+          "A_lightning_03_00011": {
+            "x": 38.79,
+            "y": 8.99,
+            "rotation": 3.01,
+            "width": 80,
+            "height": 40
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "A_lightning_03_0": {
+          "attachment": [
+            {
+              "name": "A_lightning_03_00006"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_lightning_03_00007"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_lightning_03_00008"
+            },
+            {
+              "time": 0.2,
+              "name": "A_lightning_03_00009"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_lightning_03_00010"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_lightning_03_00011"
+            },
+            {
+              "time": 0.4,
+              "name": "A_lightning_03_00000"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_lightning_03_00001"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_lightning_03_00002"
+            },
+            {
+              "time": 0.6,
+              "name": "A_lightning_03_00003"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_lightning_03_00004"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_lightning_03_00005"
+            }
+          ]
+        },
+        "A_thunder_y_00001": {
+          "attachment": [
+            {
+              "name": "A_thunder_y_00001"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_thunder_y_00003"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_thunder_y_00004"
+            },
+            {
+              "time": 0.1,
+              "name": "A_thunder_y_00006"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_thunder_y_00008"
+            },
+            {
+              "time": 0.1667,
+              "name": null
+            },
+            {
+              "time": 0.2,
+              "name": "A_thunder_y_00010"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_thunder_y_00011"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_thunder_y_00012"
+            },
+            {
+              "time": 0.3,
+              "name": "A_thunder_y_00013"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        },
+        "A_lightning_03_00000": {
+          "attachment": [
+            {
+              "name": "A_lightning_03_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_lightning_03_00001"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_lightning_03_00002"
+            },
+            {
+              "time": 0.2,
+              "name": "A_lightning_03_00003"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_lightning_03_00004"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_lightning_03_00005"
+            },
+            {
+              "time": 0.4,
+              "name": "A_lightning_03_00006"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_lightning_03_00007"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_lightning_03_00008"
+            },
+            {
+              "time": 0.6,
+              "name": "A_lightning_03_00009"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_lightning_03_00010"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_lightning_03_00011"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_lightning_03_00011"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "lei": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 1.427,
+              "y": 1.427
+            }
+          ]
+        },
+        "root": {
+          "scale": [
+            {
+              "x": 0.4,
+              "y": 0.4
+            }
+          ]
+        }
+      }
+    }
+  }
+}

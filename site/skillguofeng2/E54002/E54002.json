@@ -1,0 +1,560 @@
+{
+  "skeleton": {
+    "hash": "KGnQbVdvCcmJNHIrIQbl+ARnzaY",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "erlianduan_31",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "erlianduan_31",
+      "bone": "erlianduan_31",
+      "attachment": "erlianduan_31"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "erlianduan_31": {
+          "erlianduan_31": {
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_33": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_35": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_37": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_39": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_41": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_43": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_45": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_47": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_49": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_51": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          },
+          "erlianduan_53": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 430,
+            "height": 263
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "erlianduan_31": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "erlianduan_33"
+            },
+            {
+              "time": 0.0667,
+              "name": "erlianduan_35"
+            },
+            {
+              "time": 0.1,
+              "name": "erlianduan_37"
+            },
+            {
+              "time": 0.1333,
+              "name": "erlianduan_39"
+            },
+            {
+              "time": 0.1667,
+              "name": "erlianduan_41"
+            },
+            {
+              "time": 0.2,
+              "name": "erlianduan_43"
+            },
+            {
+              "time": 0.2333,
+              "name": "erlianduan_45"
+            },
+            {
+              "time": 0.2667,
+              "name": "erlianduan_47"
+            },
+            {
+              "time": 0.3,
+              "name": "erlianduan_49"
+            },
+            {
+              "time": 0.3333,
+              "name": "erlianduan_51"
+            },
+            {
+              "time": 0.3667,
+              "name": "erlianduan_53"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "erlianduan_31": {
+          "translate": [
+            {
+              "y": 120.82
+            }
+          ]
+        }
+      }
+    },
+    "action1": {
+      "slots": {
+        "erlianduan_31": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "erlianduan_33"
+            },
+            {
+              "time": 0.0667,
+              "name": "erlianduan_35"
+            },
+            {
+              "time": 0.1,
+              "name": "erlianduan_37"
+            },
+            {
+              "time": 0.1333,
+              "name": "erlianduan_39"
+            },
+            {
+              "time": 0.1667,
+              "name": "erlianduan_41"
+            },
+            {
+              "time": 0.2,
+              "name": "erlianduan_43"
+            },
+            {
+              "time": 0.2333,
+              "name": "erlianduan_45"
+            },
+            {
+              "time": 0.2667,
+              "name": "erlianduan_47"
+            },
+            {
+              "time": 0.3,
+              "name": "erlianduan_49"
+            },
+            {
+              "time": 0.3333,
+              "name": "erlianduan_51"
+            },
+            {
+              "time": 0.3667,
+              "name": "erlianduan_53"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "erlianduan_31": {
+          "translate": [
+            {
+              "y": 120.82
+            }
+          ]
+        }
+      }
+    },
+    "action2": {
+      "slots": {
+        "erlianduan_31": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "erlianduan_33"
+            },
+            {
+              "time": 0.0667,
+              "name": "erlianduan_35"
+            },
+            {
+              "time": 0.1,
+              "name": "erlianduan_37"
+            },
+            {
+              "time": 0.1333,
+              "name": "erlianduan_39"
+            },
+            {
+              "time": 0.1667,
+              "name": "erlianduan_41"
+            },
+            {
+              "time": 0.2,
+              "name": "erlianduan_43"
+            },
+            {
+              "time": 0.2333,
+              "name": "erlianduan_45"
+            },
+            {
+              "time": 0.2667,
+              "name": "erlianduan_47"
+            },
+            {
+              "time": 0.3,
+              "name": "erlianduan_49"
+            },
+            {
+              "time": 0.3333,
+              "name": "erlianduan_51"
+            },
+            {
+              "time": 0.3667,
+              "name": "erlianduan_53"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "erlianduan_31": {
+          "translate": [
+            {
+              "y": 120.82
+            }
+          ]
+        }
+      }
+    },
+    "action3": {
+      "slots": {
+        "erlianduan_31": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "erlianduan_33"
+            },
+            {
+              "time": 0.0667,
+              "name": "erlianduan_35"
+            },
+            {
+              "time": 0.1,
+              "name": "erlianduan_37"
+            },
+            {
+              "time": 0.1333,
+              "name": "erlianduan_39"
+            },
+            {
+              "time": 0.1667,
+              "name": "erlianduan_41"
+            },
+            {
+              "time": 0.2,
+              "name": "erlianduan_43"
+            },
+            {
+              "time": 0.2333,
+              "name": "erlianduan_45"
+            },
+            {
+              "time": 0.2667,
+              "name": "erlianduan_47"
+            },
+            {
+              "time": 0.3,
+              "name": "erlianduan_49"
+            },
+            {
+              "time": 0.3333,
+              "name": "erlianduan_51"
+            },
+            {
+              "time": 0.3667,
+              "name": "erlianduan_53"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "erlianduan_31": {
+          "translate": [
+            {
+              "y": 120.82
+            }
+          ]
+        }
+      }
+    },
+    "action4": {
+      "slots": {
+        "erlianduan_31": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "erlianduan_33"
+            },
+            {
+              "time": 0.0667,
+              "name": "erlianduan_35"
+            },
+            {
+              "time": 0.1,
+              "name": "erlianduan_37"
+            },
+            {
+              "time": 0.1333,
+              "name": "erlianduan_39"
+            },
+            {
+              "time": 0.1667,
+              "name": "erlianduan_41"
+            },
+            {
+              "time": 0.2,
+              "name": "erlianduan_43"
+            },
+            {
+              "time": 0.2333,
+              "name": "erlianduan_45"
+            },
+            {
+              "time": 0.2667,
+              "name": "erlianduan_47"
+            },
+            {
+              "time": 0.3,
+              "name": "erlianduan_49"
+            },
+            {
+              "time": 0.3333,
+              "name": "erlianduan_51"
+            },
+            {
+              "time": 0.3667,
+              "name": "erlianduan_53"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "erlianduan_31": {
+          "translate": [
+            {
+              "y": 120.82
+            }
+          ]
+        }
+      }
+    },
+    "action5": {
+      "slots": {
+        "erlianduan_31": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "erlianduan_33"
+            },
+            {
+              "time": 0.0667,
+              "name": "erlianduan_35"
+            },
+            {
+              "time": 0.1,
+              "name": "erlianduan_37"
+            },
+            {
+              "time": 0.1333,
+              "name": "erlianduan_39"
+            },
+            {
+              "time": 0.1667,
+              "name": "erlianduan_41"
+            },
+            {
+              "time": 0.2,
+              "name": "erlianduan_43"
+            },
+            {
+              "time": 0.2333,
+              "name": "erlianduan_45"
+            },
+            {
+              "time": 0.2667,
+              "name": "erlianduan_47"
+            },
+            {
+              "time": 0.3,
+              "name": "erlianduan_49"
+            },
+            {
+              "time": 0.3333,
+              "name": "erlianduan_51"
+            },
+            {
+              "time": 0.3667,
+              "name": "erlianduan_53"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "erlianduan_31": {
+          "translate": [
+            {
+              "y": 120.82
+            }
+          ]
+        }
+      }
+    },
+    "action6": {
+      "slots": {
+        "erlianduan_31": {
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "erlianduan_33"
+            },
+            {
+              "time": 0.0667,
+              "name": "erlianduan_35"
+            },
+            {
+              "time": 0.1,
+              "name": "erlianduan_37"
+            },
+            {
+              "time": 0.1333,
+              "name": "erlianduan_39"
+            },
+            {
+              "time": 0.1667,
+              "name": "erlianduan_41"
+            },
+            {
+              "time": 0.2,
+              "name": "erlianduan_43"
+            },
+            {
+              "time": 0.2333,
+              "name": "erlianduan_45"
+            },
+            {
+              "time": 0.2667,
+              "name": "erlianduan_47"
+            },
+            {
+              "time": 0.3,
+              "name": "erlianduan_49"
+            },
+            {
+              "time": 0.3333,
+              "name": "erlianduan_51"
+            },
+            {
+              "time": 0.3667,
+              "name": "erlianduan_53"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "erlianduan_31": {
+          "translate": [
+            {
+              "y": 120.82
+            }
+          ]
+        }
+      }
+    }
+  }
+}

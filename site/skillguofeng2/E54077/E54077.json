@@ -1,0 +1,227 @@
+{
+  "skeleton": {
+    "hash": "Bajuwe/489MC40Mj2qPR80ztJBM",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "tx_atk1",
+      "parent": "root"
+    },
+    {
+      "name": "hit",
+      "parent": "tx_atk1"
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_hit_00000",
+      "bone": "hit"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_hit_00000": {
+          "A_hit_00000": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00001": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00002": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00003": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00004": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00005": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00006": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00007": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00008": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00009": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00010": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00011": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00012": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00013": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00014": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00015": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00016": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00017": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00018": {
+            "width": 250,
+            "height": 250
+          },
+          "A_hit_00019": {
+            "width": 250,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "A_hit_00000": {
+          "attachment": [
+            {
+              "name": "A_hit_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_hit_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_hit_00011"
+            },
+            {
+              "time": 0.1,
+              "name": "A_hit_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_hit_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_hit_00005"
+            },
+            {
+              "time": 0.2,
+              "name": "A_hit_00006"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_hit_00007"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_hit_00008"
+            },
+            {
+              "time": 0.3,
+              "name": "A_hit_00009"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_hit_00010"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_hit_00011"
+            },
+            {
+              "time": 0.4,
+              "name": "A_hit_00012"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_hit_00013"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_hit_00014"
+            },
+            {
+              "time": 0.5,
+              "name": "A_hit_00015"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_hit_00016"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_hit_00017"
+            },
+            {
+              "time": 0.6,
+              "name": "A_hit_00018"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_hit_00019"
+            },
+            {
+              "time": 0.6667,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "hit": {
+          "scale": [
+            {
+              "x": 3,
+              "y": 3
+            }
+          ]
+        },
+        "root": {
+          "scale": [
+            {
+              "x": 0.33,
+              "y": 0.33
+            }
+          ]
+        }
+      }
+    }
+  }
+}

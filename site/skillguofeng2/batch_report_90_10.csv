@@ -1,0 +1,20 @@
+﻿folder,status,gif,frames,duration_seconds,message
+E54103,failed,,,,no drawable frames
+E54104,failed,,,,no drawable frames
+E54105,failed,,,,no drawable frames
+E54106,failed,,,,no drawable frames
+E54107,ok,E54107_action1.gif,21,1.3333,
+E54107,ok,E54107_action2.gif,39,2.5,
+E54107,ok,E54107_hurt.gif,6,0.3333,
+E54107,ok,E54107_run.gif,21,1.3333,
+E54107,ok,E54107_stand2.gif,21,1.3333,
+E54108,failed,,,,no drawable frames
+E54109,failed,,,,'xy'
+E54110,ok,E54110_action1.gif,30,2.1667,
+E54110,ok,E54110_action2.gif,27,1.6667,
+E54110,ok,E54110_eshi.gif,3,0.0667,
+E54110,ok,E54110_hurt.gif,6,0.3333,
+E54110,ok,E54110_run.gif,16,1.0,
+E54110,ok,E54110_stand2.gif,46,3.0,
+E54111,failed,,,,no drawable frames
+E54112,failed,,,,'xy'

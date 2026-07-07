@@ -1,0 +1,805 @@
+{
+  "skeleton": {
+    "hash": "8Awowv8PI9XVrhljPZg6B6G2hHU",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "y": -75,
+      "scaleX": -0.7,
+      "scaleY": 0.7
+    },
+    {
+      "name": "a1hit",
+      "parent": "root",
+      "scaleX": 1.2552,
+      "scaleY": 1.2552
+    },
+    {
+      "name": "nijian5",
+      "parent": "a1hit",
+      "rotation": 69.42
+    },
+    {
+      "name": "nijian6",
+      "parent": "a1hit",
+      "rotation": -77.82,
+      "scaleY": 1.322
+    },
+    {
+      "name": "nijian7",
+      "parent": "a1hit",
+      "rotation": 4.97,
+      "scaleX": -1,
+      "scaleY": 1.4505
+    },
+    {
+      "name": "k",
+      "parent": "a1hit"
+    },
+    {
+      "name": "h",
+      "parent": "a1hit",
+      "rotation": -34.13
+    }
+  ],
+  "slots": [
+    {
+      "name": "penjian_004_csq_3",
+      "bone": "nijian5"
+    },
+    {
+      "name": "penjian_004_csq_5",
+      "bone": "nijian7"
+    },
+    {
+      "name": "penjian_004_csq_4",
+      "bone": "nijian6"
+    },
+    {
+      "name": "A_juji",
+      "bone": "k",
+      "color": "cfc563ff"
+    },
+    {
+      "name": "A_tu_dis_00004",
+      "bone": "h",
+      "color": "ffffffad"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_tu_dis_00004": {
+          "A_tu_dis_00004": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00005": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00006": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00007": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00008": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00009": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00010": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00011": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00012": {
+            "width": 170,
+            "height": 85
+          },
+          "A_tu_dis_00013": {
+            "width": 170,
+            "height": 85
+          }
+        },
+        "A_juji": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "penjian_004_csq_3": {
+          "penjian_004_csq_00000": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00001": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00002": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00003": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00004": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00005": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00006": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00007": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00008": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00009": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00010": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00011": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00012": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00013": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00014": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00015": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          }
+        },
+        "penjian_004_csq_4": {
+          "penjian_004_csq_00000": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00001": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00002": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00003": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00004": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00005": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00006": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00007": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00008": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00009": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00010": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00011": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00012": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00013": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00014": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00015": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          }
+        },
+        "penjian_004_csq_5": {
+          "penjian_004_csq_00000": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00001": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00002": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00003": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00004": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00005": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00006": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00007": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00008": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00009": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00010": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00011": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00012": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00013": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00014": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          },
+          "penjian_004_csq_00015": {
+            "y": 30.47,
+            "width": 128,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "attack": {},
+    "hit": {},
+    "ready": {},
+    "shake_point": {}
+  },
+  "animations": {
+    "action": {
+      "slots": {
+        "penjian_004_csq_3": {
+          "color": [
+            {
+              "time": 0.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff0c"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "penjian_004_csq_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "penjian_004_csq_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "penjian_004_csq_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "penjian_004_csq_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "penjian_004_csq_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "penjian_004_csq_00005"
+            },
+            {
+              "time": 0.2,
+              "name": "penjian_004_csq_00006"
+            },
+            {
+              "time": 0.2333,
+              "name": "penjian_004_csq_00007"
+            },
+            {
+              "time": 0.2667,
+              "name": "penjian_004_csq_00008"
+            },
+            {
+              "time": 0.3,
+              "name": "penjian_004_csq_00009"
+            },
+            {
+              "time": 0.3333,
+              "name": "penjian_004_csq_00010"
+            },
+            {
+              "time": 0.3667,
+              "name": "penjian_004_csq_00011"
+            },
+            {
+              "time": 0.4,
+              "name": "penjian_004_csq_00012"
+            },
+            {
+              "time": 0.4333,
+              "name": "penjian_004_csq_00013"
+            },
+            {
+              "time": 0.4667,
+              "name": "penjian_004_csq_00014"
+            },
+            {
+              "time": 0.5,
+              "name": "penjian_004_csq_00015"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        },
+        "A_juji": {
+          "color": [
+            {
+              "time": 0.1,
+              "color": "cfc563ff"
+            },
+            {
+              "time": 0.3333,
+              "color": "a08e5310"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_juji"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        },
+        "penjian_004_csq_4": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5667,
+              "color": "ffffff0c"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "penjian_004_csq_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "penjian_004_csq_00001"
+            },
+            {
+              "time": 0.1,
+              "name": "penjian_004_csq_00002"
+            },
+            {
+              "time": 0.1333,
+              "name": "penjian_004_csq_00003"
+            },
+            {
+              "time": 0.1667,
+              "name": "penjian_004_csq_00004"
+            },
+            {
+              "time": 0.2,
+              "name": "penjian_004_csq_00005"
+            },
+            {
+              "time": 0.2333,
+              "name": "penjian_004_csq_00006"
+            },
+            {
+              "time": 0.2667,
+              "name": "penjian_004_csq_00007"
+            },
+            {
+              "time": 0.3,
+              "name": "penjian_004_csq_00008"
+            },
+            {
+              "time": 0.3333,
+              "name": "penjian_004_csq_00009"
+            },
+            {
+              "time": 0.3667,
+              "name": "penjian_004_csq_00010"
+            },
+            {
+              "time": 0.4,
+              "name": "penjian_004_csq_00011"
+            },
+            {
+              "time": 0.4333,
+              "name": "penjian_004_csq_00012"
+            },
+            {
+              "time": 0.4667,
+              "name": "penjian_004_csq_00013"
+            },
+            {
+              "time": 0.5,
+              "name": "penjian_004_csq_00014"
+            },
+            {
+              "time": 0.5333,
+              "name": "penjian_004_csq_00015"
+            },
+            {
+              "time": 0.5667,
+              "name": null
+            }
+          ]
+        },
+        "A_tu_dis_00004": {
+          "attachment": [
+            {
+              "name": "A_tu_dis_00004"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_tu_dis_00005"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_tu_dis_00006"
+            },
+            {
+              "time": 0.1,
+              "name": "A_tu_dis_00007"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_tu_dis_00008"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_tu_dis_00009"
+            },
+            {
+              "time": 0.2,
+              "name": "A_tu_dis_00010"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_tu_dis_00011"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_tu_dis_00012"
+            },
+            {
+              "time": 0.3,
+              "name": "A_tu_dis_00013"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        },
+        "penjian_004_csq_5": {
+          "color": [
+            {
+              "time": 0.2667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff0c"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "penjian_004_csq_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "penjian_004_csq_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "penjian_004_csq_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "penjian_004_csq_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "penjian_004_csq_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "penjian_004_csq_00005"
+            },
+            {
+              "time": 0.2,
+              "name": "penjian_004_csq_00006"
+            },
+            {
+              "time": 0.2333,
+              "name": "penjian_004_csq_00007"
+            },
+            {
+              "time": 0.2667,
+              "name": "penjian_004_csq_00008"
+            },
+            {
+              "time": 0.3,
+              "name": "penjian_004_csq_00009"
+            },
+            {
+              "time": 0.3333,
+              "name": "penjian_004_csq_00010"
+            },
+            {
+              "time": 0.3667,
+              "name": "penjian_004_csq_00011"
+            },
+            {
+              "time": 0.4,
+              "name": "penjian_004_csq_00012"
+            },
+            {
+              "time": 0.4333,
+              "name": "penjian_004_csq_00013"
+            },
+            {
+              "time": 0.4667,
+              "name": "penjian_004_csq_00014"
+            },
+            {
+              "time": 0.5,
+              "name": "penjian_004_csq_00015"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "nijian7": {
+          "scale": [
+            {},
+            {
+              "time": 0.0667,
+              "x": 3.649,
+              "y": 3.649
+            },
+            {
+              "time": 0.3,
+              "x": 5.05,
+              "y": 5.05
+            },
+            {
+              "time": 0.5333,
+              "x": 5.338,
+              "y": 5.338
+            }
+          ]
+        },
+        "h": {
+          "scale": [
+            {},
+            {
+              "time": 0.0667,
+              "x": 5.018,
+              "y": 5.018
+            },
+            {
+              "time": 0.3333,
+              "x": 6.528,
+              "y": 6.528
+            }
+          ]
+        },
+        "nijian5": {
+          "scale": [
+            {},
+            {
+              "time": 0.0667,
+              "x": 3.649,
+              "y": 3.649
+            },
+            {
+              "time": 0.3,
+              "x": 5.05,
+              "y": 5.05
+            },
+            {
+              "time": 0.5333,
+              "x": 5.338,
+              "y": 5.338
+            }
+          ]
+        },
+        "nijian6": {
+          "scale": [
+            {
+              "time": 0.0333
+            },
+            {
+              "time": 0.1,
+              "x": 3.649,
+              "y": 3.649
+            },
+            {
+              "time": 0.3333,
+              "x": 5.05,
+              "y": 5.05
+            },
+            {
+              "time": 0.5667,
+              "x": 5.338,
+              "y": 5.338
+            }
+          ]
+        },
+        "k": {
+          "scale": [
+            {},
+            {
+              "time": 0.1,
+              "x": 2.796,
+              "y": 2.796
+            },
+            {
+              "time": 0.3333,
+              "x": 4.814,
+              "y": 4.814
+            }
+          ]
+        },
+        "root": {
+          "translate": [
+            {
+              "y": 75
+            }
+          ],
+          "scale": [
+            {
+              "x": 0.571,
+              "y": 0.571
+            }
+          ]
+        }
+      }
+    }
+  }
+}

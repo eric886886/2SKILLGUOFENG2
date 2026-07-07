@@ -1,0 +1,23 @@
+﻿folder,status,gif,frames,duration_seconds,message
+E54090,ok,E54090_action.gif,11,0.7,
+E54090,ok,E54090_action2_hit.gif,9,0.5667,
+E54091,ok,E54091_action1.gif,6,0.3,
+E54091,ok,E54091_action2.gif,8,0.4667,
+E54092,ok,E54092_action1.gif,41,2.7,
+E54092,ok,E54092_action2.gif,44,2.8667,
+E54093,ok,E54093_action1.gif,6,0.4,
+E54093,ok,E54093_action2.gif,5,0.2333,
+E54094,ok,E54094_action1.gif,33,2.1333,
+E54094,ok,E54094_action2.gif,6,0.3667,
+E54095,ok,E54095_action1.gif,6,0.3667,
+E54095,ok,E54095_action2.gif,34,2.1667,
+E54098,ok,E54098_action1.gif,10,0.6667,
+E54098,ok,E54098_action2.gif,6,0.3,
+E54098,ok,E54098_action3.gif,10,0.6667,
+E54098,ok,E54098_action4.gif,11,0.6667,
+E54099,ok,E54099_action1.gif,21,1.3667,
+E54099,ok,E54099_action2.gif,23,1.5333,
+E54099,ok,E54099_action3.gif,33,2.2,
+E54099,ok,E54099_action5.gif,24,1.5667,
+E54101,failed,,,,no drawable frames
+E54102,failed,,,,no drawable frames

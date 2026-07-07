@@ -1,0 +1,808 @@
+{
+  "skeleton": {
+    "hash": "/BKGOoIaPTou5mVXU5BR0H3t100",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.4,
+      "scaleY": 0.4
+    },
+    {
+      "name": "a1_hit_1",
+      "parent": "root",
+      "rotation": 33.36
+    },
+    {
+      "name": "blackline",
+      "parent": "a1_hit_1"
+    },
+    {
+      "name": "glow_line",
+      "parent": "a1_hit_1",
+      "rotation": -89.97,
+      "y": 1.67
+    },
+    {
+      "name": "glow_hit",
+      "parent": "a1_hit_1"
+    },
+    {
+      "name": "hit_line",
+      "parent": "a1_hit_1"
+    },
+    {
+      "name": "mo",
+      "parent": "a1_hit_1",
+      "x": -2.65,
+      "y": -12.16
+    },
+    {
+      "name": "a1_hit_lizi",
+      "parent": "a1_hit_1",
+      "x": -24.85,
+      "y": -22.77
+    },
+    {
+      "name": "black_qi",
+      "parent": "a1_hit_1"
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_penmo_00000",
+      "bone": "mo"
+    },
+    {
+      "name": "A_black_line",
+      "bone": "blackline"
+    },
+    {
+      "name": "A_lizi_blue_00000",
+      "bone": "a1_hit_lizi"
+    },
+    {
+      "name": "A_line_blue",
+      "bone": "glow_line",
+      "blend": "additive"
+    },
+    {
+      "name": "A_line_hit_blue",
+      "bone": "hit_line",
+      "blend": "additive"
+    },
+    {
+      "name": "A_glow_blue",
+      "bone": "glow_hit",
+      "blend": "additive"
+    },
+    {
+      "name": "A_juji",
+      "bone": "black_qi",
+      "color": "000000ff"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_lizi_blue_00000": {
+          "A_lizi_blue_00000": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00001": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00002": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00003": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00004": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00005": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00006": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00007": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          },
+          "A_lizi_blue_00008": {
+            "x": 24.85,
+            "y": 22.77,
+            "width": 500,
+            "height": 300
+          }
+        },
+        "A_line_blue": {
+          "A_line_blue": {
+            "x": 0.5,
+            "y": 0.5,
+            "width": 105,
+            "height": 115
+          }
+        },
+        "A_juji": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "A_glow_blue": {
+          "A_glow_blue": {
+            "x": -1.18,
+            "y": 2.06,
+            "width": 146,
+            "height": 146
+          }
+        },
+        "A_penmo_00000": {
+          "A_penmo_00000": {
+            "x": 2.65,
+            "y": 12.16,
+            "width": 150,
+            "height": 150
+          },
+          "A_penmo_00001": {
+            "x": 2.65,
+            "y": 12.16,
+            "width": 150,
+            "height": 150
+          },
+          "A_penmo_00002": {
+            "x": 2.65,
+            "y": 12.16,
+            "width": 150,
+            "height": 150
+          },
+          "A_penmo_00003": {
+            "x": 2.65,
+            "y": 12.16,
+            "width": 150,
+            "height": 150
+          },
+          "A_penmo_00004": {
+            "x": 2.65,
+            "y": 12.16,
+            "width": 150,
+            "height": 150
+          },
+          "A_penmo_00005": {
+            "x": 2.65,
+            "y": 12.16,
+            "width": 150,
+            "height": 150
+          }
+        },
+        "A_black_line": {
+          "A_black_line": {
+            "width": 242,
+            "height": 32
+          }
+        },
+        "A_line_hit_blue": {
+          "A_line_hit_blue": {
+            "width": 242,
+            "height": 32
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "A_line_hit_blue": {
+          "attachment": [
+            {
+              "name": "A_line_hit_blue"
+            },
+            {
+              "time": 0.2667,
+              "name": null
+            }
+          ]
+        },
+        "A_black_line": {
+          "attachment": [
+            {
+              "name": "A_black_line"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        },
+        "A_lizi_blue_00000": {
+          "attachment": [
+            {
+              "name": "A_lizi_blue_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_lizi_blue_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_lizi_blue_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "A_lizi_blue_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_lizi_blue_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_lizi_blue_00005"
+            },
+            {
+              "time": 0.2,
+              "name": "A_lizi_blue_00006"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_lizi_blue_00007"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_lizi_blue_00008"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        },
+        "A_glow_blue": {
+          "attachment": [
+            {
+              "name": "A_glow_blue"
+            },
+            {
+              "time": 0.1667,
+              "name": null
+            }
+          ]
+        },
+        "A_line_blue": {
+          "attachment": [
+            {
+              "name": "A_line_blue"
+            },
+            {
+              "time": 0.2333,
+              "name": null
+            }
+          ]
+        },
+        "A_penmo_00000": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff14"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_penmo_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_penmo_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_penmo_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "A_penmo_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_penmo_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_penmo_00005"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        },
+        "A_juji": {
+          "color": [
+            {
+              "time": 0.2333,
+              "color": "000000ff"
+            },
+            {
+              "time": 0.3667,
+              "color": "00000005"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_juji"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "a1_hit_lizi": {
+          "translate": [
+            {
+              "x": 13.21,
+              "y": 25.64
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.974,
+              "y": 1.974
+            }
+          ]
+        },
+        "black_qi": {
+          "scale": [
+            {
+              "x": 0.724,
+              "y": 0.724
+            },
+            {
+              "time": 0.1333,
+              "x": 1.696,
+              "y": 1.696
+            },
+            {
+              "time": 0.3667,
+              "x": 2.107,
+              "y": 2.107
+            }
+          ]
+        },
+        "mo": {
+          "scale": [
+            {
+              "curve": 0.116,
+              "c2": 0.49,
+              "c3": 0.75
+            },
+            {
+              "time": 0.3333,
+              "x": 1.988,
+              "y": 1.988
+            }
+          ]
+        },
+        "hit_line": {
+          "scale": [
+            {},
+            {
+              "time": 0.0333,
+              "x": 2.969,
+              "y": 3.385
+            },
+            {
+              "time": 0.0667,
+              "x": 3.633,
+              "y": 2.355
+            },
+            {
+              "time": 0.1333,
+              "x": 2.025,
+              "y": 0.795
+            },
+            {
+              "time": 0.2333,
+              "x": 1.178,
+              "y": 0.251
+            }
+          ]
+        },
+        "glow_line": {
+          "scale": [
+            {},
+            {
+              "time": 0.0333,
+              "x": 3.987,
+              "y": 6.164
+            },
+            {
+              "time": 0.1,
+              "x": 1.75,
+              "y": 4.333
+            },
+            {
+              "time": 0.2,
+              "x": 0.177,
+              "y": 3.046
+            }
+          ]
+        },
+        "glow_hit": {
+          "scale": [
+            {
+              "x": 2.365,
+              "y": 2.365
+            },
+            {
+              "time": 0.0333,
+              "x": 4.773,
+              "y": 4.773
+            },
+            {
+              "time": 0.1333,
+              "x": 1.554,
+              "y": 1.554
+            }
+          ]
+        },
+        "blackline": {
+          "scale": [
+            {},
+            {
+              "time": 0.0333,
+              "x": 3.244,
+              "y": 1.908
+            },
+            {
+              "time": 0.1,
+              "x": 3.905,
+              "y": 0.649
+            },
+            {
+              "time": 0.2667,
+              "x": 1.829,
+              "y": 0.253
+            },
+            {
+              "time": 0.3333,
+              "x": 1.225,
+              "y": 0.207
+            }
+          ]
+        }
+      }
+    },
+    "action1": {
+      "slots": {
+        "A_line_hit_blue": {
+          "attachment": [
+            {
+              "name": "A_line_hit_blue"
+            },
+            {
+              "time": 0.2667,
+              "name": null
+            }
+          ]
+        },
+        "A_black_line": {
+          "attachment": [
+            {
+              "name": "A_black_line"
+            },
+            {
+              "time": 0.3667,
+              "name": null
+            }
+          ]
+        },
+        "A_lizi_blue_00000": {
+          "attachment": [
+            {
+              "name": "A_lizi_blue_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_lizi_blue_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_lizi_blue_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "A_lizi_blue_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_lizi_blue_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_lizi_blue_00005"
+            },
+            {
+              "time": 0.2,
+              "name": "A_lizi_blue_00006"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_lizi_blue_00007"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_lizi_blue_00008"
+            },
+            {
+              "time": 0.3,
+              "name": null
+            }
+          ]
+        },
+        "A_glow_blue": {
+          "attachment": [
+            {
+              "name": "A_glow_blue"
+            },
+            {
+              "time": 0.1667,
+              "name": null
+            }
+          ]
+        },
+        "A_line_blue": {
+          "attachment": [
+            {
+              "name": "A_line_blue"
+            },
+            {
+              "time": 0.2333,
+              "name": null
+            }
+          ]
+        },
+        "A_penmo_00000": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff14"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_penmo_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_penmo_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_penmo_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "A_penmo_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_penmo_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_penmo_00005"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        },
+        "A_juji": {
+          "color": [
+            {
+              "time": 0.2333,
+              "color": "000000ff"
+            },
+            {
+              "time": 0.3667,
+              "color": "00000005"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_juji"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "a1_hit_lizi": {
+          "translate": [
+            {
+              "x": 13.21,
+              "y": 25.64
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.974,
+              "y": 1.974
+            }
+          ]
+        },
+        "black_qi": {
+          "scale": [
+            {
+              "x": 0.724,
+              "y": 0.724
+            },
+            {
+              "time": 0.1333,
+              "x": 1.696,
+              "y": 1.696
+            },
+            {
+              "time": 0.3667,
+              "x": 2.107,
+              "y": 2.107
+            }
+          ]
+        },
+        "mo": {
+          "scale": [
+            {
+              "curve": 0.116,
+              "c2": 0.49,
+              "c3": 0.75
+            },
+            {
+              "time": 0.3333,
+              "x": 1.988,
+              "y": 1.988
+            }
+          ]
+        },
+        "hit_line": {
+          "scale": [
+            {},
+            {
+              "time": 0.0333,
+              "x": 2.969,
+              "y": 3.385
+            },
+            {
+              "time": 0.0667,
+              "x": 3.633,
+              "y": 2.355
+            },
+            {
+              "time": 0.1333,
+              "x": 2.025,
+              "y": 0.795
+            },
+            {
+              "time": 0.2333,
+              "x": 1.178,
+              "y": 0.251
+            }
+          ]
+        },
+        "glow_line": {
+          "scale": [
+            {},
+            {
+              "time": 0.0333,
+              "x": 3.987,
+              "y": 6.164
+            },
+            {
+              "time": 0.1,
+              "x": 1.75,
+              "y": 4.333
+            },
+            {
+              "time": 0.2,
+              "x": 0.177,
+              "y": 3.046
+            }
+          ]
+        },
+        "glow_hit": {
+          "scale": [
+            {
+              "x": 2.365,
+              "y": 2.365
+            },
+            {
+              "time": 0.0333,
+              "x": 4.773,
+              "y": 4.773
+            },
+            {
+              "time": 0.1333,
+              "x": 1.554,
+              "y": 1.554
+            }
+          ]
+        },
+        "blackline": {
+          "scale": [
+            {},
+            {
+              "time": 0.0333,
+              "x": 3.244,
+              "y": 1.908
+            },
+            {
+              "time": 0.1,
+              "x": 3.905,
+              "y": 0.649
+            },
+            {
+              "time": 0.2667,
+              "x": 1.829,
+              "y": 0.253
+            },
+            {
+              "time": 0.3333,
+              "x": 1.225,
+              "y": 0.207
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "time": 1.9
+        }
+      ]
+    }
+  }
+}

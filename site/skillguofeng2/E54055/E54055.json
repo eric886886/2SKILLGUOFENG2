@@ -1,0 +1,149 @@
+{
+  "skeleton": {
+    "hash": "vfk5EvQQNIsx6kg6G8DbvgFDbnE",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.1,
+      "scaleY": 0.1
+    },
+    {
+      "name": "atk01/dandao_p01/dandao_p0029",
+      "parent": "root",
+      "x": -0.17,
+      "y": 0.02,
+      "scaleX": 8,
+      "scaleY": 8
+    }
+  ],
+  "slots": [
+    {
+      "name": "atk01/dandao_p01/dandao_p0029",
+      "bone": "atk01/dandao_p01/dandao_p0029",
+      "attachment": "atk01/dandao_p01/dandao_p0029"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "atk01/dandao_p01/dandao_p0029": {
+          "atk01/dandao_p01/dandao_p0029": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0030": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0031": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0032": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0033": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0034": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0035": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0036": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          },
+          "atk01/dandao_p01/dandao_p0037": {
+            "x": 0.17,
+            "y": -0.02,
+            "width": 800,
+            "height": 800
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "atk01/dandao_p01/dandao_p0029": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "atk01/dandao_p01/dandao_p0030"
+            },
+            {
+              "time": 0.1333,
+              "name": "atk01/dandao_p01/dandao_p0031"
+            },
+            {
+              "time": 0.2,
+              "name": "atk01/dandao_p01/dandao_p0032"
+            },
+            {
+              "time": 0.2667,
+              "name": "atk01/dandao_p01/dandao_p0033"
+            },
+            {
+              "time": 0.3333,
+              "name": "atk01/dandao_p01/dandao_p0034"
+            },
+            {
+              "time": 0.4,
+              "name": "atk01/dandao_p01/dandao_p0035"
+            },
+            {
+              "time": 0.4667,
+              "name": "atk01/dandao_p01/dandao_p0036"
+            },
+            {
+              "time": 0.5333,
+              "name": "atk01/dandao_p01/dandao_p0037"
+            },
+            {
+              "time": 0.6,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "atk01/dandao_p01/dandao_p0029": {
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        }
+      }
+    }
+  }
+}

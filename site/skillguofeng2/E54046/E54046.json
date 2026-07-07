@@ -1,0 +1,215 @@
+{
+  "skeleton": {
+    "hash": "Vd9ucF03GUstaykwmOBETpfkGA0",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "a4",
+      "parent": "root",
+      "length": 229
+    }
+  ],
+  "slots": [
+    {
+      "name": "dl/dl_004",
+      "bone": "a4"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "dl/dl_004": {
+          "dl/dl_004": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_005": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_006": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_007": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_008": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_009": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_010": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_011": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_012": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_013": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_014": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_015": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_016": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_017": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_018": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_019": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_020": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_021": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_022": {
+            "width": 488,
+            "height": 646
+          },
+          "dl/dl_023": {
+            "width": 488,
+            "height": 646
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "dl/dl_004": {
+          "attachment": [
+            {
+              "name": "dl/dl_004"
+            },
+            {
+              "time": 0.0667,
+              "name": "dl/dl_005"
+            },
+            {
+              "time": 0.1333,
+              "name": "dl/dl_006"
+            },
+            {
+              "time": 0.2,
+              "name": "dl/dl_007"
+            },
+            {
+              "time": 0.2667,
+              "name": "dl/dl_008"
+            },
+            {
+              "time": 0.3333,
+              "name": "dl/dl_009"
+            },
+            {
+              "time": 0.4,
+              "name": "dl/dl_010"
+            },
+            {
+              "time": 0.4667,
+              "name": "dl/dl_011"
+            },
+            {
+              "time": 0.5333,
+              "name": "dl/dl_012"
+            },
+            {
+              "time": 0.6,
+              "name": "dl/dl_013"
+            },
+            {
+              "time": 0.6667,
+              "name": "dl/dl_014"
+            },
+            {
+              "time": 0.7333,
+              "name": "dl/dl_015"
+            },
+            {
+              "time": 0.8,
+              "name": "dl/dl_016"
+            },
+            {
+              "time": 0.8667,
+              "name": "dl/dl_017"
+            },
+            {
+              "time": 0.9333,
+              "name": "dl/dl_018"
+            },
+            {
+              "time": 1,
+              "name": "dl/dl_019"
+            },
+            {
+              "time": 1.0667,
+              "name": "dl/dl_020"
+            },
+            {
+              "time": 1.1333,
+              "name": "dl/dl_021"
+            },
+            {
+              "time": 1.2,
+              "name": "dl/dl_022"
+            },
+            {
+              "time": 1.2667,
+              "name": "dl/dl_023"
+            },
+            {
+              "time": 1.3333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "root": {
+          "translate": [
+            {
+              "y": 111.62
+            }
+          ]
+        }
+      }
+    }
+  }
+}

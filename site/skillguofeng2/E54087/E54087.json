@@ -1,0 +1,1128 @@
+{
+  "skeleton": {
+    "hash": "0Ii3D1t+VTy9WKooaGllcPsjzHw",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.3,
+      "scaleY": 0.3
+    },
+    {
+      "name": "buff_fire_once",
+      "parent": "root"
+    },
+    {
+      "name": "banyuan",
+      "parent": "buff_fire_once"
+    },
+    {
+      "name": "huoquan2",
+      "parent": "buff_fire_once",
+      "scaleY": 0.4708
+    },
+    {
+      "name": "huoquan_ro2",
+      "parent": "huoquan2"
+    },
+    {
+      "name": "huoquan_yuan2",
+      "parent": "huoquan2",
+      "scaleX": 1.4339,
+      "scaleY": 1.4339
+    },
+    {
+      "name": "buff_fire_loop",
+      "parent": "buff_fire_once",
+      "x": 706.66,
+      "y": 680.68
+    },
+    {
+      "name": "loop_ring",
+      "parent": "buff_fire_loop",
+      "scaleY": 0.4708
+    },
+    {
+      "name": "huoquan_ro3",
+      "parent": "loop_ring",
+      "x": -706.66,
+      "y": -1445.79
+    },
+    {
+      "name": "kuosan12",
+      "parent": "buff_fire_once"
+    },
+    {
+      "name": "rotation15",
+      "parent": "kuosan12"
+    },
+    {
+      "name": "rotation16",
+      "parent": "kuosan12",
+      "rotation": -42.37
+    },
+    {
+      "name": "rotation17",
+      "parent": "kuosan12",
+      "rotation": 54.01
+    },
+    {
+      "name": "qiliu_buff4",
+      "parent": "buff_fire_once",
+      "scaleX": -4.1614,
+      "scaleY": 20.951
+    },
+    {
+      "name": "half_glow",
+      "parent": "buff_fire_once"
+    },
+    {
+      "name": "qiliu_buff5",
+      "parent": "buff_fire_loop",
+      "x": -706.66,
+      "y": -680.68,
+      "scaleX": -4.1614,
+      "scaleY": 20.951
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_juji16",
+      "bone": "rotation15"
+    },
+    {
+      "name": "A_juji17",
+      "bone": "rotation16"
+    },
+    {
+      "name": "A_juji18",
+      "bone": "rotation17"
+    },
+    {
+      "name": "A_heibai_uv_5",
+      "bone": "qiliu_buff4",
+      "blend": "additive"
+    },
+    {
+      "name": "A_heibai_uv_6",
+      "bone": "qiliu_buff5",
+      "color": "ff6a0098",
+      "blend": "additive"
+    },
+    {
+      "name": "A_huoquan3",
+      "bone": "huoquan_ro2",
+      "blend": "additive"
+    },
+    {
+      "name": "A_huoquan5",
+      "bone": "huoquan_ro3",
+      "blend": "additive"
+    },
+    {
+      "name": "A_huoquan4",
+      "bone": "huoquan_yuan2",
+      "blend": "additive"
+    },
+    {
+      "name": "A_huoquan_ban",
+      "bone": "banyuan",
+      "blend": "additive"
+    },
+    {
+      "name": "A_glow_orange_half3",
+      "bone": "half_glow",
+      "blend": "additive"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_huoquan5": {
+          "A_huoquan": {
+            "width": 300,
+            "height": 300
+          }
+        },
+        "A_glow_orange_half3": {
+          "A_glow_orange_half": {
+            "y": 24.08,
+            "width": 128,
+            "height": 75
+          }
+        },
+        "A_huoquan_ban": {
+          "A_huoquan_ban": {
+            "y": 89.9,
+            "width": 269,
+            "height": 239
+          }
+        },
+        "A_juji16": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          },
+          "A_wave": {
+            "width": 128,
+            "height": 128
+          }
+        },
+        "A_juji17": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          },
+          "A_wave": {
+            "width": 128,
+            "height": 128
+          }
+        },
+        "A_juji18": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          },
+          "A_wave": {
+            "width": 128,
+            "height": 128
+          }
+        },
+        "A_heibai_uv_5": {
+          "A_heibai_uv_00000": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              41.58,
+              -5.88,
+              -43.42,
+              -5.81,
+              -43.38,
+              49.19,
+              41.62,
+              49.12
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6
+            ],
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_1": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00001",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_2": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00002",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_3": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00003",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_4": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00004",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_5": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00005",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_6": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00006",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_7": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00007",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_8": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00008",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_9": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00009",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_10": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00010",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          }
+        },
+        "A_heibai_uv_6": {
+          "A_heibai_uv_00000": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0,
+              1,
+              0,
+              0,
+              1,
+              0
+            ],
+            "triangles": [
+              1,
+              2,
+              3,
+              1,
+              3,
+              0
+            ],
+            "vertices": [
+              41.58,
+              -5.88,
+              -43.42,
+              -5.81,
+              -43.38,
+              49.19,
+              41.62,
+              49.12
+            ],
+            "hull": 4,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              0,
+              6
+            ],
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_1": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00001",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_2": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00002",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_3": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00003",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_4": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00004",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_5": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00005",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_6": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00006",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_7": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00007",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_8": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00008",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_9": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00009",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          },
+          "A_heibai_uv_10": {
+            "type": "linkedmesh",
+            "path": "A_heibai_uv_00010",
+            "parent": "A_heibai_uv_00000",
+            "width": 85,
+            "height": 55
+          }
+        },
+        "A_huoquan3": {
+          "A_huoquan": {
+            "width": 300,
+            "height": 300
+          }
+        },
+        "A_huoquan4": {
+          "A_huoquan2": {
+            "scaleX": 1.5467,
+            "width": 128,
+            "height": 128
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action1": {
+      "slots": {
+        "A_heibai_uv_6": {
+          "attachment": [
+            {
+              "name": "A_heibai_uv_00000"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_heibai_uv_1"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_heibai_uv_2"
+            },
+            {
+              "time": 0.2,
+              "name": "A_heibai_uv_3"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_heibai_uv_4"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_heibai_uv_5"
+            },
+            {
+              "time": 0.4,
+              "name": "A_heibai_uv_6"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_heibai_uv_7"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_heibai_uv_8"
+            },
+            {
+              "time": 0.6,
+              "name": "A_heibai_uv_9"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_heibai_uv_10"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_heibai_uv_00000"
+            },
+            {
+              "time": 0.8,
+              "name": "A_heibai_uv_1"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_heibai_uv_2"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_heibai_uv_3"
+            },
+            {
+              "time": 1,
+              "name": "A_heibai_uv_4"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_heibai_uv_5"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_heibai_uv_6"
+            },
+            {
+              "time": 1.2,
+              "name": "A_heibai_uv_7"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_heibai_uv_8"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_heibai_uv_9"
+            },
+            {
+              "time": 1.4,
+              "name": "A_heibai_uv_10"
+            },
+            {
+              "time": 1.4667,
+              "name": "A_heibai_uv_00000"
+            },
+            {
+              "time": 1.5333,
+              "name": "A_heibai_uv_1"
+            },
+            {
+              "time": 1.6,
+              "name": "A_heibai_uv_2"
+            },
+            {
+              "time": 1.6667,
+              "name": "A_heibai_uv_3"
+            },
+            {
+              "time": 1.7333,
+              "name": "A_heibai_uv_4"
+            },
+            {
+              "time": 1.8,
+              "name": "A_heibai_uv_5"
+            },
+            {
+              "time": 1.8667,
+              "name": "A_heibai_uv_6"
+            },
+            {
+              "time": 1.9333,
+              "name": "A_heibai_uv_7"
+            },
+            {
+              "time": 2,
+              "name": "A_heibai_uv_8"
+            },
+            {
+              "time": 2.0667,
+              "name": "A_heibai_uv_9"
+            },
+            {
+              "time": 2.1333,
+              "name": "A_heibai_uv_10"
+            },
+            {
+              "time": 2.2,
+              "name": "A_heibai_uv_00000"
+            },
+            {
+              "time": 2.2667,
+              "name": "A_heibai_uv_1"
+            },
+            {
+              "time": 2.3333,
+              "name": "A_heibai_uv_2"
+            },
+            {
+              "time": 2.4,
+              "name": "A_heibai_uv_3"
+            },
+            {
+              "time": 2.4667,
+              "name": "A_heibai_uv_4"
+            },
+            {
+              "time": 2.5333,
+              "name": "A_heibai_uv_5"
+            },
+            {
+              "time": 2.6,
+              "name": "A_heibai_uv_6"
+            },
+            {
+              "time": 2.6667,
+              "name": "A_heibai_uv_7"
+            },
+            {
+              "time": 2.7333,
+              "name": "A_heibai_uv_8"
+            },
+            {
+              "time": 2.8,
+              "name": "A_heibai_uv_9"
+            },
+            {
+              "time": 2.8667,
+              "name": "A_heibai_uv_10"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "qiliu_buff5": {
+          "translate": [
+            {
+              "y": -156
+            }
+          ],
+          "scale": [
+            {
+              "x": 2.777,
+              "y": 0.7
+            }
+          ]
+        }
+      }
+    },
+    "action2": {
+      "slots": {
+        "A_huoquan5": {
+          "attachment": [
+            {
+              "name": "A_huoquan"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "huoquan_ro3": {
+          "rotate": [
+            {
+              "angle": 72.7
+            },
+            {
+              "time": 2.8667,
+              "angle": 166.38
+            }
+          ],
+          "scale": [
+            {
+              "x": 3.778,
+              "y": 3.778
+            }
+          ]
+        }
+      }
+    },
+    "action3": {
+      "slots": {
+        "A_juji17": {
+          "color": [
+            {
+              "time": 0.1333,
+              "color": "f3ff00ff"
+            },
+            {
+              "time": 0.3,
+              "color": "ffeb00ff"
+            },
+            {
+              "time": 0.4667,
+              "color": "ffffff08"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.1333,
+              "name": "A_juji"
+            },
+            {
+              "time": 0.5,
+              "name": null
+            }
+          ]
+        },
+        "A_huoquan3": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_huoquan"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        },
+        "A_huoquan4": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.4333,
+              "color": "ffffff08"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_huoquan2"
+            },
+            {
+              "time": 0.4667,
+              "name": null
+            }
+          ]
+        },
+        "A_glow_orange_half3": {
+          "color": [
+            {
+              "time": 0.0667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "A_glow_orange_half"
+            },
+            {
+              "time": 0.2333,
+              "name": null
+            }
+          ]
+        },
+        "A_juji16": {
+          "color": [
+            {
+              "time": 0.0333,
+              "color": "f3ff00ff"
+            },
+            {
+              "time": 0.2,
+              "color": "ffeb00ff"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffffff08"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "A_juji"
+            },
+            {
+              "time": 0.4,
+              "name": null
+            }
+          ]
+        },
+        "A_juji18": {
+          "color": [
+            {
+              "time": 0.2333,
+              "color": "f3ff00ff"
+            },
+            {
+              "time": 0.4,
+              "color": "ffeb00ff"
+            },
+            {
+              "time": 0.6,
+              "color": "ffffff08"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.2333,
+              "name": "A_juji"
+            },
+            {
+              "time": 0.6333,
+              "name": null
+            }
+          ]
+        },
+        "A_huoquan_ban": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.5,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_huoquan_ban"
+            },
+            {
+              "time": 0.5333,
+              "name": null
+            }
+          ]
+        },
+        "A_heibai_uv_5": {
+          "color": [
+            {
+              "time": 0.0667,
+              "color": "f3ff00ff"
+            },
+            {
+              "time": 0.1333,
+              "color": "ff8600ff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3,
+              "color": "ff8600ff"
+            },
+            {
+              "time": 0.6,
+              "color": "ff640000"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "A_heibai_uv_00000"
+            },
+            {
+              "time": 0.1,
+              "name": "A_heibai_uv_1"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_heibai_uv_2"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_heibai_uv_3"
+            },
+            {
+              "time": 0.2,
+              "name": "A_heibai_uv_4"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_heibai_uv_5"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_heibai_uv_6"
+            },
+            {
+              "time": 0.3,
+              "name": "A_heibai_uv_7"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_heibai_uv_8"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_heibai_uv_9"
+            },
+            {
+              "time": 0.4,
+              "name": "A_heibai_uv_10"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_heibai_uv_00000"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_heibai_uv_1"
+            },
+            {
+              "time": 0.5,
+              "name": "A_heibai_uv_2"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_heibai_uv_3"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_heibai_uv_4"
+            },
+            {
+              "time": 0.6,
+              "name": "A_heibai_uv_5"
+            },
+            {
+              "time": 0.6333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "rotation15": {
+          "scale": [
+            {
+              "time": 0.0333,
+              "x": 0.654,
+              "y": 0.654
+            },
+            {
+              "time": 0.3667,
+              "x": 3.453,
+              "y": 3.453
+            }
+          ]
+        },
+        "banyuan": {
+          "scale": [
+            {
+              "x": 0.584,
+              "y": 0.584
+            },
+            {
+              "time": 0.0667,
+              "x": 2.163,
+              "y": 2.163
+            },
+            {
+              "time": 0.1667,
+              "x": 4.126,
+              "y": 4.126
+            },
+            {
+              "time": 0.5,
+              "x": 4.605,
+              "y": 4.605
+            }
+          ]
+        },
+        "half_glow": {
+          "translate": [
+            {
+              "time": 0.0333
+            },
+            {
+              "time": 0.1333,
+              "y": 417.21
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.0333,
+              "x": 9.491,
+              "y": 17.888
+            },
+            {
+              "time": 0.1,
+              "x": 23.008,
+              "y": 73.268
+            },
+            {
+              "time": 0.2667,
+              "x": 26.975,
+              "y": 85.9
+            }
+          ]
+        },
+        "qiliu_buff4": {
+          "translate": [
+            {
+              "time": 0.0667,
+              "y": -102
+            },
+            {
+              "time": 0.1333,
+              "y": -270
+            }
+          ],
+          "scale": [
+            {
+              "time": 0.0667,
+              "x": 2.62
+            },
+            {
+              "time": 0.1333,
+              "x": 3.406,
+              "y": 1.54
+            },
+            {
+              "time": 0.3,
+              "x": 4.468,
+              "y": 1.54
+            },
+            {
+              "time": 0.6,
+              "x": 4.7,
+              "y": 1.86
+            }
+          ]
+        },
+        "rotation16": {
+          "scale": [
+            {
+              "time": 0.1333,
+              "x": 0.654,
+              "y": 0.654
+            },
+            {
+              "time": 0.4667,
+              "x": 3.453,
+              "y": 3.453
+            }
+          ]
+        },
+        "huoquan_ro2": {
+          "rotate": [
+            {},
+            {
+              "time": 0.1333,
+              "angle": 72.7
+            },
+            {
+              "time": 0.5333,
+              "angle": 104.2
+            }
+          ],
+          "scale": [
+            {},
+            {
+              "time": 0.1333,
+              "x": 3.778,
+              "y": 3.778
+            },
+            {
+              "time": 0.5333,
+              "x": 5.365,
+              "y": 5.365
+            }
+          ]
+        },
+        "rotation17": {
+          "scale": [
+            {
+              "time": 0.2333,
+              "x": 0.654,
+              "y": 0.654
+            },
+            {
+              "time": 0.6,
+              "x": 3.453,
+              "y": 3.453
+            }
+          ]
+        },
+        "huoquan_yuan2": {
+          "scale": [
+            {},
+            {
+              "time": 0.0667,
+              "x": 3.845,
+              "y": 3.845
+            },
+            {
+              "time": 0.2,
+              "x": 5.993,
+              "y": 5.993
+            },
+            {
+              "time": 0.5,
+              "x": 6.271,
+              "y": 6.271
+            }
+          ]
+        },
+        "kuosan12": {
+          "scale": [
+            {
+              "time": 0.0333,
+              "x": 2.807,
+              "y": 1.306
+            },
+            {
+              "time": 0.2667,
+              "x": 3.808,
+              "y": 1.772
+            }
+          ]
+        }
+      },
+      "drawOrder": [
+        {
+          "time": 2.0667
+        }
+      ]
+    }
+  }
+}

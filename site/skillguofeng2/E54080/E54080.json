@@ -1,0 +1,772 @@
+{
+  "skeleton": {
+    "hash": "GFrECbfNXlkyPSgVixoQPZ4ZwqU",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "bone",
+      "parent": "root",
+      "x": -0.74,
+      "y": 0.08
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_buff_thunder_00001",
+      "bone": "root"
+    },
+    {
+      "name": "A_thunder_word",
+      "bone": "bone"
+    },
+    {
+      "name": "A_thunder_big_00000",
+      "bone": "root"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_thunder_word": {
+          "A_thunder_word": {
+            "x": 0.74,
+            "y": -0.08,
+            "width": 200,
+            "height": 200
+          }
+        },
+        "A_thunder_big_00000": {
+          "A_thunder_big_00000": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00001": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00002": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00003": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00004": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00005": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00006": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00007": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00008": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00009": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00010": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00011": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00012": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00013": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00014": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00015": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00016": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00017": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00018": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00019": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00020": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00021": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00022": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00023": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00024": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00025": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00026": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00027": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00028": {
+            "width": 300,
+            "height": 300
+          },
+          "A_thunder_big_00029": {
+            "width": 300,
+            "height": 300
+          }
+        },
+        "A_buff_thunder_00001": {
+          "A_buff_thunder_00001": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00002": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00003": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00004": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00005": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00006": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00007": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00008": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00009": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00010": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00011": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00012": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00015": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00016": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00017": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00018": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00019": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00020": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00022": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00023": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00025": {
+            "width": 250,
+            "height": 250
+          },
+          "A_buff_thunder_00026": {
+            "width": 250,
+            "height": 250
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "A_thunder_word": {
+          "color": [
+            {
+              "color": "ffffff12"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_thunder_word"
+            }
+          ]
+        },
+        "A_buff_thunder_00001": {
+          "attachment": [
+            {
+              "name": "A_buff_thunder_00001"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_buff_thunder_00002"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_buff_thunder_00003"
+            },
+            {
+              "time": 0.1,
+              "name": "A_buff_thunder_00004"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_buff_thunder_00005"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_buff_thunder_00006"
+            },
+            {
+              "time": 0.2,
+              "name": "A_buff_thunder_00007"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_buff_thunder_00008"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_buff_thunder_00009"
+            },
+            {
+              "time": 0.3,
+              "name": "A_buff_thunder_00010"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_buff_thunder_00011"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_buff_thunder_00012"
+            },
+            {
+              "time": 0.4,
+              "name": "A_buff_thunder_00015"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_buff_thunder_00016"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_buff_thunder_00017"
+            },
+            {
+              "time": 0.5,
+              "name": "A_buff_thunder_00018"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_buff_thunder_00019"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_buff_thunder_00020"
+            },
+            {
+              "time": 0.6,
+              "name": "A_buff_thunder_00022"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_buff_thunder_00023"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_buff_thunder_00025"
+            },
+            {
+              "time": 0.7,
+              "name": "A_buff_thunder_00026"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_buff_thunder_00001"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_buff_thunder_00002"
+            },
+            {
+              "time": 0.8,
+              "name": "A_buff_thunder_00003"
+            },
+            {
+              "time": 0.8333,
+              "name": "A_buff_thunder_00004"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_buff_thunder_00005"
+            },
+            {
+              "time": 0.9,
+              "name": "A_buff_thunder_00006"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_buff_thunder_00007"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_buff_thunder_00008"
+            },
+            {
+              "time": 1,
+              "name": "A_buff_thunder_00009"
+            },
+            {
+              "time": 1.0333,
+              "name": "A_buff_thunder_00010"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_buff_thunder_00011"
+            },
+            {
+              "time": 1.1,
+              "name": "A_buff_thunder_00012"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_buff_thunder_00015"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_buff_thunder_00016"
+            },
+            {
+              "time": 1.2,
+              "name": "A_buff_thunder_00017"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_buff_thunder_00018"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_buff_thunder_00019"
+            },
+            {
+              "time": 1.3,
+              "name": "A_buff_thunder_00020"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_buff_thunder_00022"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_buff_thunder_00023"
+            },
+            {
+              "time": 1.4,
+              "name": "A_buff_thunder_00025"
+            },
+            {
+              "time": 1.4333,
+              "name": "A_buff_thunder_00026"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "scale": [
+            {
+              "x": 0.57,
+              "y": 0.57
+            },
+            {
+              "time": 0.6667,
+              "x": 1.521,
+              "y": 1.521
+            }
+          ]
+        }
+      }
+    },
+    "buff_thunder_big": {
+      "slots": {
+        "A_thunder_big_00000": {
+          "attachment": [
+            {
+              "name": "A_thunder_big_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_thunder_big_00001"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_thunder_big_00002"
+            },
+            {
+              "time": 0.1,
+              "name": "A_thunder_big_00003"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_thunder_big_00004"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_thunder_big_00005"
+            },
+            {
+              "time": 0.2,
+              "name": "A_thunder_big_00006"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_thunder_big_00007"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_thunder_big_00008"
+            },
+            {
+              "time": 0.3,
+              "name": "A_thunder_big_00009"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_thunder_big_00010"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_thunder_big_00011"
+            },
+            {
+              "time": 0.4,
+              "name": "A_thunder_big_00012"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_thunder_big_00013"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_thunder_big_00014"
+            },
+            {
+              "time": 0.5,
+              "name": "A_thunder_big_00015"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_thunder_big_00016"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_thunder_big_00017"
+            },
+            {
+              "time": 0.6,
+              "name": "A_thunder_big_00018"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_thunder_big_00019"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_thunder_big_00020"
+            },
+            {
+              "time": 0.7,
+              "name": "A_thunder_big_00021"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_thunder_big_00022"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_thunder_big_00023"
+            },
+            {
+              "time": 0.8,
+              "name": "A_thunder_big_00024"
+            },
+            {
+              "time": 0.8333,
+              "name": "A_thunder_big_00025"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_thunder_big_00026"
+            },
+            {
+              "time": 0.9,
+              "name": "A_thunder_big_00027"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_thunder_big_00028"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_thunder_big_00029"
+            },
+            {
+              "time": 1,
+              "name": "A_thunder_big_00000"
+            },
+            {
+              "time": 1.0333,
+              "name": "A_thunder_big_00001"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_thunder_big_00002"
+            },
+            {
+              "time": 1.1,
+              "name": "A_thunder_big_00003"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_thunder_big_00004"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_thunder_big_00005"
+            },
+            {
+              "time": 1.2,
+              "name": "A_thunder_big_00006"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_thunder_big_00007"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_thunder_big_00008"
+            },
+            {
+              "time": 1.3,
+              "name": "A_thunder_big_00009"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_thunder_big_00010"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_thunder_big_00011"
+            },
+            {
+              "time": 1.4,
+              "name": "A_thunder_big_00012"
+            },
+            {
+              "time": 1.4333,
+              "name": "A_thunder_big_00013"
+            },
+            {
+              "time": 1.4667,
+              "name": "A_thunder_big_00014"
+            },
+            {
+              "time": 1.5,
+              "name": "A_thunder_big_00015"
+            },
+            {
+              "time": 1.5333,
+              "name": "A_thunder_big_00016"
+            },
+            {
+              "time": 1.5667,
+              "name": "A_thunder_big_00017"
+            },
+            {
+              "time": 1.6,
+              "name": "A_thunder_big_00018"
+            },
+            {
+              "time": 1.6333,
+              "name": "A_thunder_big_00019"
+            },
+            {
+              "time": 1.6667,
+              "name": "A_thunder_big_00020"
+            },
+            {
+              "time": 1.7,
+              "name": "A_thunder_big_00021"
+            },
+            {
+              "time": 1.7333,
+              "name": "A_thunder_big_00022"
+            },
+            {
+              "time": 1.7667,
+              "name": "A_thunder_big_00023"
+            },
+            {
+              "time": 1.8,
+              "name": "A_thunder_big_00024"
+            },
+            {
+              "time": 1.8333,
+              "name": "A_thunder_big_00025"
+            },
+            {
+              "time": 1.8667,
+              "name": "A_thunder_big_00026"
+            },
+            {
+              "time": 1.9,
+              "name": "A_thunder_big_00027"
+            },
+            {
+              "time": 1.9333,
+              "name": "A_thunder_big_00028"
+            },
+            {
+              "time": 1.9667,
+              "name": "A_thunder_big_00029"
+            }
+          ]
+        },
+        "A_thunder_word": {
+          "color": [
+            {
+              "color": "ffffff12"
+            },
+            {
+              "time": 0.1667,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.6667,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_thunder_word"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "bone": {
+          "scale": [
+            {
+              "x": 0.57,
+              "y": 0.57
+            },
+            {
+              "time": 0.6667,
+              "x": 1.521,
+              "y": 1.521
+            }
+          ]
+        }
+      }
+    }
+  }
+}

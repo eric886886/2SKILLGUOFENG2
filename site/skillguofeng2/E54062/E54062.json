@@ -1,0 +1,295 @@
+{
+  "skeleton": {
+    "hash": "ePtll/8F1mM0uij8g5hwOJbCasU",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "scaleX": 0.1,
+      "scaleY": 0.1
+    },
+    {
+      "name": "atk03/dun_buff_s02/dun_buff_s02_020",
+      "parent": "root",
+      "x": 1.04,
+      "y": 14.82,
+      "scaleX": 8,
+      "scaleY": 8
+    }
+  ],
+  "slots": [
+    {
+      "name": "atk03/dun_buff_s02/dun_buff_s02_020",
+      "bone": "atk03/dun_buff_s02/dun_buff_s02_020",
+      "attachment": "atk03/dun_buff_s02/dun_buff_s02_020"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "atk03/dun_buff_s02/dun_buff_s02_020": {
+          "atk03/dun_buff_s02/dun_buff_s02_020": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_021": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_022": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_023": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_024": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_025": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_026": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_027": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_028": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_029": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_030": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_031": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_032": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_033": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_034": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_035": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_036": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_037": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_038": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_039": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_040": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_041": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_042": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          },
+          "atk03/dun_buff_s02/dun_buff_s02_043": {
+            "x": -1.04,
+            "y": -14.82,
+            "width": 800,
+            "height": 800
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action": {
+      "slots": {
+        "atk03/dun_buff_s02/dun_buff_s02_020": {
+          "attachment": [
+            {
+              "time": 0.0667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_021"
+            },
+            {
+              "time": 0.1333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_022"
+            },
+            {
+              "time": 0.2,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_023"
+            },
+            {
+              "time": 0.2667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_024"
+            },
+            {
+              "time": 0.3333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_025"
+            },
+            {
+              "time": 0.4,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_026"
+            },
+            {
+              "time": 0.4667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_027"
+            },
+            {
+              "time": 0.5333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_028"
+            },
+            {
+              "time": 0.6,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_029"
+            },
+            {
+              "time": 0.6667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_030"
+            },
+            {
+              "time": 0.7333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_031"
+            },
+            {
+              "time": 0.8,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_032"
+            },
+            {
+              "time": 0.8667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_033"
+            },
+            {
+              "time": 0.9333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_034"
+            },
+            {
+              "time": 1,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_035"
+            },
+            {
+              "time": 1.0667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_036"
+            },
+            {
+              "time": 1.1333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_037"
+            },
+            {
+              "time": 1.2,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_038"
+            },
+            {
+              "time": 1.2667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_039"
+            },
+            {
+              "time": 1.3333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_040"
+            },
+            {
+              "time": 1.4,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_041"
+            },
+            {
+              "time": 1.4667,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_042"
+            },
+            {
+              "time": 1.5333,
+              "name": "atk03/dun_buff_s02/dun_buff_s02_043"
+            }
+          ]
+        }
+      },
+      "bones": {
+        "atk03/dun_buff_s02/dun_buff_s02_020": {
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        }
+      }
+    }
+  }
+}

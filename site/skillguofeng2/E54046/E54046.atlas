@@ -1,0 +1,146 @@
+
+E54046.png
+size: 1995,395
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+dl/dl_004
+  rotate: false
+  xy: 1580, 55
+  size: 161, 82
+  orig: 488, 646
+  offset: 213, 101
+  index: -1
+dl/dl_005
+  rotate: true
+  xy: 516, 197
+  size: 196, 221
+  orig: 488, 646
+  offset: 178, 101
+  index: -1
+dl/dl_006
+  rotate: true
+  xy: 739, 197
+  size: 196, 221
+  orig: 488, 646
+  offset: 178, 101
+  index: -1
+dl/dl_007
+  rotate: true
+  xy: 962, 197
+  size: 196, 221
+  orig: 488, 646
+  offset: 178, 101
+  index: -1
+dl/dl_008
+  rotate: true
+  xy: 1185, 197
+  size: 196, 221
+  orig: 488, 646
+  offset: 178, 101
+  index: -1
+dl/dl_009
+  rotate: true
+  xy: 1408, 197
+  size: 196, 221
+  orig: 488, 646
+  offset: 178, 101
+  index: -1
+dl/dl_010
+  rotate: true
+  xy: 2, 197
+  size: 196, 255
+  orig: 488, 646
+  offset: 178, 67
+  index: -1
+dl/dl_011
+  rotate: true
+  xy: 259, 197
+  size: 196, 255
+  orig: 488, 646
+  offset: 178, 67
+  index: -1
+dl/dl_012
+  rotate: false
+  xy: 1631, 139
+  size: 194, 254
+  orig: 488, 646
+  offset: 180, 67
+  index: -1
+dl/dl_013
+  rotate: true
+  xy: 2, 2
+  size: 193, 254
+  orig: 488, 646
+  offset: 180, 67
+  index: -1
+dl/dl_014
+  rotate: true
+  xy: 258, 4
+  size: 191, 254
+  orig: 488, 646
+  offset: 180, 67
+  index: -1
+dl/dl_015
+  rotate: true
+  xy: 514, 4
+  size: 191, 252
+  orig: 488, 646
+  offset: 180, 67
+  index: -1
+dl/dl_016
+  rotate: true
+  xy: 768, 4
+  size: 191, 250
+  orig: 488, 646
+  offset: 180, 67
+  index: -1
+dl/dl_017
+  rotate: true
+  xy: 1020, 5
+  size: 190, 233
+  orig: 488, 646
+  offset: 180, 68
+  index: -1
+dl/dl_018
+  rotate: true
+  xy: 1255, 9
+  size: 186, 233
+  orig: 488, 646
+  offset: 183, 68
+  index: -1
+dl/dl_019
+  rotate: true
+  xy: 1827, 208
+  size: 185, 166
+  orig: 488, 646
+  offset: 184, 68
+  index: -1
+dl/dl_020
+  rotate: true
+  xy: 1827, 29
+  size: 177, 165
+  orig: 488, 646
+  offset: 189, 69
+  index: -1
+dl/dl_021
+  rotate: true
+  xy: 1490, 27
+  size: 168, 88
+  orig: 488, 646
+  offset: 193, 71
+  index: -1
+dl/dl_022
+  rotate: true
+  xy: 1743, 10
+  size: 127, 62
+  orig: 488, 646
+  offset: 215, 81
+  index: -1
+dl/dl_023
+  rotate: true
+  xy: 1743, 10
+  size: 127, 62
+  orig: 488, 646
+  offset: 215, 81
+  index: -1

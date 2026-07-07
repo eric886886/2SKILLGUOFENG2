@@ -1,0 +1,765 @@
+{
+  "skeleton": {
+    "hash": "rH2zQVmmK4Hwa0h3RMMyQ5ugO2E",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "rotation": -0.1,
+      "y": -120,
+      "scaleX": 0.1,
+      "scaleY": 0.1
+    },
+    {
+      "name": "texiaosucai/atk_01/shifa_p/shifa_p_000",
+      "parent": "root",
+      "x": -0.03,
+      "y": 0.31,
+      "scaleX": 8,
+      "scaleY": 8,
+      "color": "00ff0aff"
+    },
+    {
+      "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_000",
+      "parent": "root",
+      "x": 389.38,
+      "y": -331.72,
+      "scaleX": 8,
+      "scaleY": 8,
+      "color": "0062ffff"
+    },
+    {
+      "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_000",
+      "parent": "root",
+      "x": -5.38,
+      "y": 4.21,
+      "scaleX": 8,
+      "scaleY": 8
+    }
+  ],
+  "slots": [
+    {
+      "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_000",
+      "bone": "texiaosucai/atk_02/shifa_s02/shifa_s02_000"
+    },
+    {
+      "name": "texiaosucai/atk_01/shifa_p/shifa_p_000",
+      "bone": "texiaosucai/atk_01/shifa_p/shifa_p_000"
+    },
+    {
+      "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_000",
+      "bone": "texiaosucai/atk_02/shifa_s01/shifa_s01_000"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "texiaosucai/atk_01/shifa_p/shifa_p_000": {
+          "texiaosucai/atk_01/shifa_p/shifa_p_000": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_01/shifa_p/shifa_p_001": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_01/shifa_p/shifa_p_002": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_01/shifa_p/shifa_p_003": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_01/shifa_p/shifa_p_004": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_01/shifa_p/shifa_p_005": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_01/shifa_p/shifa_p_006": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_01/shifa_p/shifa_p_007": {
+            "x": 1.03,
+            "y": 0.69,
+            "width": 800,
+            "height": 800
+          }
+        },
+        "texiaosucai/atk_02/shifa_s01/shifa_s01_000": {
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_000": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_001": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_002": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_003": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_004": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_005": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_006": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_007": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_008": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_009": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_010": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_011": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_012": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_013": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_014": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_015": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_016": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_017": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_018": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_019": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_020": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_021": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_022": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s01/shifa_s01_023": {
+            "x": 0.64,
+            "y": -21.98,
+            "width": 800,
+            "height": 800
+          }
+        },
+        "texiaosucai/atk_02/shifa_s02/shifa_s02_000": {
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_000": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_001": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_002": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_003": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_004": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_005": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_006": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_007": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_008": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_009": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_010": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_011": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_012": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_013": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_014": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_015": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_016": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_017": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_018": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_019": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_020": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_021": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_022": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          },
+          "texiaosucai/atk_02/shifa_s02/shifa_s02_023": {
+            "x": 6.38,
+            "y": -3.21,
+            "width": 800,
+            "height": 800
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "attack": {},
+    "camTrans": {},
+    "camTransEnd": {},
+    "hit": {},
+    "ready": {},
+    "shake_point": {}
+  },
+  "animations": {
+    "action1": {
+      "slots": {
+        "texiaosucai/atk_01/shifa_p/shifa_p_000": {
+          "attachment": [
+            {
+              "time": 0.5667,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_000"
+            },
+            {
+              "time": 0.6333,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_001"
+            },
+            {
+              "time": 0.7,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_002"
+            },
+            {
+              "time": 0.7667,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_003"
+            },
+            {
+              "time": 0.8333,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_004"
+            },
+            {
+              "time": 0.9,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_005"
+            },
+            {
+              "time": 0.9667,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_006"
+            },
+            {
+              "time": 1.0333,
+              "name": "texiaosucai/atk_01/shifa_p/shifa_p_007"
+            },
+            {
+              "time": 1.1,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "texiaosucai/atk_01/shifa_p/shifa_p_000": {
+          "translate": [
+            {
+              "x": 646.87,
+              "y": 1663.24
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "ready"
+        },
+        {
+          "time": 0.7667,
+          "name": "attack"
+        },
+        {
+          "time": 1.1333,
+          "name": "hit"
+        }
+      ]
+    },
+    "action2": {
+      "slots": {
+        "texiaosucai/atk_02/shifa_s01/shifa_s01_000": {
+          "attachment": [
+            {
+              "time": 0.6,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_000"
+            },
+            {
+              "time": 0.6667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_001"
+            },
+            {
+              "time": 0.7333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_002"
+            },
+            {
+              "time": 0.8,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_003"
+            },
+            {
+              "time": 0.8667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_004"
+            },
+            {
+              "time": 0.9333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_005"
+            },
+            {
+              "time": 1,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_006"
+            },
+            {
+              "time": 1.0667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_007"
+            },
+            {
+              "time": 1.1333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_008"
+            },
+            {
+              "time": 1.2,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_009"
+            },
+            {
+              "time": 1.2667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_010"
+            },
+            {
+              "time": 1.3333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_011"
+            },
+            {
+              "time": 1.4,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_012"
+            },
+            {
+              "time": 1.4667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_013"
+            },
+            {
+              "time": 1.5333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_014"
+            },
+            {
+              "time": 1.6,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_015"
+            },
+            {
+              "time": 1.6667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_016"
+            },
+            {
+              "time": 1.7333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_017"
+            },
+            {
+              "time": 1.7667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_018"
+            },
+            {
+              "time": 1.8,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_019"
+            },
+            {
+              "time": 1.8333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_020"
+            },
+            {
+              "time": 1.9,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_021"
+            },
+            {
+              "time": 1.9667,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_022"
+            },
+            {
+              "time": 2.0333,
+              "name": "texiaosucai/atk_02/shifa_s01/shifa_s01_023"
+            },
+            {
+              "time": 2.1,
+              "name": null
+            }
+          ]
+        },
+        "texiaosucai/atk_02/shifa_s02/shifa_s02_000": {
+          "attachment": [
+            {
+              "time": 0.6,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_000"
+            },
+            {
+              "time": 0.6667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_001"
+            },
+            {
+              "time": 0.7333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_002"
+            },
+            {
+              "time": 0.8,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_003"
+            },
+            {
+              "time": 0.8667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_004"
+            },
+            {
+              "time": 0.9333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_005"
+            },
+            {
+              "time": 1,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_006"
+            },
+            {
+              "time": 1.0667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_007"
+            },
+            {
+              "time": 1.1333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_008"
+            },
+            {
+              "time": 1.2,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_009"
+            },
+            {
+              "time": 1.2667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_010"
+            },
+            {
+              "time": 1.3333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_011"
+            },
+            {
+              "time": 1.4,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_012"
+            },
+            {
+              "time": 1.4667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_013"
+            },
+            {
+              "time": 1.5333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_014"
+            },
+            {
+              "time": 1.6,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_015"
+            },
+            {
+              "time": 1.6667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_016"
+            },
+            {
+              "time": 1.7333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_017"
+            },
+            {
+              "time": 1.7667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_018"
+            },
+            {
+              "time": 1.8,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_019"
+            },
+            {
+              "time": 1.8333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_020"
+            },
+            {
+              "time": 1.9,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_021"
+            },
+            {
+              "time": 1.9667,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_022"
+            },
+            {
+              "time": 2.0333,
+              "name": "texiaosucai/atk_02/shifa_s02/shifa_s02_023"
+            },
+            {
+              "time": 2.1,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "texiaosucai/atk_02/shifa_s01/shifa_s01_000": {
+          "translate": [
+            {
+              "x": -47.27,
+              "y": -55.39
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        },
+        "texiaosucai/atk_02/shifa_s02/shifa_s02_000": {
+          "translate": [
+            {
+              "x": 62.13,
+              "y": 35.52
+            }
+          ],
+          "scale": [
+            {
+              "x": 1.25,
+              "y": 1.25
+            }
+          ]
+        },
+        "root": {
+          "rotate": [
+            {
+              "time": 0.9333
+            },
+            {
+              "time": 1.1,
+              "angle": 0.47
+            },
+            {
+              "time": 1.2667
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "ready"
+        },
+        {
+          "time": 0.1667,
+          "name": "attack"
+        },
+        {
+          "time": 1.6667,
+          "name": "hit"
+        },
+        {
+          "time": 1.6667,
+          "name": "shake_point"
+        }
+      ]
+    },
+    "hurt": {},
+    "run": {},
+    "stand2": {}
+  }
+}

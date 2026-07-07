@@ -1,0 +1,111 @@
+
+E54020.png
+size: 862,534
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+beihouhua_08
+  rotate: false
+  xy: 713, 399
+  size: 132, 133
+  orig: 190, 187
+  offset: 29, 27
+  index: -1
+beihouhua_10
+  rotate: false
+  xy: 711, 206
+  size: 148, 149
+  orig: 190, 187
+  offset: 21, 19
+  index: -1
+beihouhua_12
+  rotate: true
+  xy: 529, 12
+  size: 164, 165
+  orig: 190, 187
+  offset: 13, 11
+  index: -1
+beihouhua_14
+  rotate: false
+  xy: 2, 357
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_16
+  rotate: false
+  xy: 180, 357
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_18
+  rotate: true
+  xy: 358, 356
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_20
+  rotate: true
+  xy: 2, 179
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_22
+  rotate: true
+  xy: 179, 179
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_24
+  rotate: false
+  xy: 356, 179
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_26
+  rotate: true
+  xy: 534, 178
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_28
+  rotate: false
+  xy: 535, 357
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_30
+  rotate: false
+  xy: 2, 2
+  size: 176, 175
+  orig: 190, 187
+  offset: 7, 6
+  index: -1
+beihouhua_32
+  rotate: true
+  xy: 180, 3
+  size: 174, 175
+  orig: 190, 187
+  offset: 8, 6
+  index: -1
+beihouhua_34
+  rotate: false
+  xy: 357, 6
+  size: 170, 171
+  orig: 190, 187
+  offset: 10, 8
+  index: -1
+beihouhua_36
+  rotate: true
+  xy: 696, 11
+  size: 165, 164
+  orig: 190, 187
+  offset: 12, 12
+  index: -1

@@ -1,0 +1,4021 @@
+{
+  "skeleton": {
+    "hash": "6oMn/sFpSueerECJvEVCGCpSfYA",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root",
+      "x": -200,
+      "y": 150,
+      "scaleX": 0.4,
+      "scaleY": 0.4
+    },
+    {
+      "name": "xishou_xuanwo",
+      "parent": "root"
+    },
+    {
+      "name": "xuanwodi",
+      "parent": "xishou_xuanwo",
+      "scaleX": 0.3382,
+      "scaleY": 0.1353
+    },
+    {
+      "name": "xuanwo_di",
+      "parent": "xuanwodi",
+      "scaleX": 3.565,
+      "scaleY": 3.565
+    },
+    {
+      "name": "ringhuan",
+      "parent": "xuanwodi",
+      "scaleX": 4.345,
+      "scaleY": 4.345
+    },
+    {
+      "name": "huan2",
+      "parent": "xuanwodi",
+      "scaleX": 3.8474,
+      "scaleY": 3.8474
+    },
+    {
+      "name": "xuanwodise",
+      "parent": "xuanwodi",
+      "scaleX": 22.481,
+      "scaleY": 22.481
+    },
+    {
+      "name": "xixing",
+      "parent": "xishou_xuanwo"
+    },
+    {
+      "name": "xishou1",
+      "parent": "xixing",
+      "length": 643.8,
+      "rotation": 143.62,
+      "x": -101.58,
+      "y": -5.09,
+      "scaleX": 1.6131,
+      "scaleY": 1.4381
+    },
+    {
+      "name": "xishou2",
+      "parent": "xixing",
+      "length": 643.8,
+      "rotation": 24.38,
+      "x": -7.99,
+      "y": -0.06,
+      "scaleX": 1.6131,
+      "scaleY": 1.4381
+    },
+    {
+      "name": "xishou3",
+      "parent": "xixing",
+      "length": 643.8,
+      "rotation": 90.69,
+      "x": 63.56,
+      "y": 33.38,
+      "scaleX": 1.9598,
+      "scaleY": -2.0679
+    },
+    {
+      "name": "xishou4",
+      "parent": "xixing",
+      "length": 643.8,
+      "rotation": -42.96,
+      "x": 82.21,
+      "y": -26.59,
+      "scaleX": 1.6131,
+      "scaleY": 1.4381,
+      "shearX": 8.56
+    },
+    {
+      "name": "xishou5",
+      "parent": "xixing",
+      "length": 643.8,
+      "rotation": -154.65,
+      "x": -82.27,
+      "y": -69.04,
+      "scaleX": 1.6131,
+      "scaleY": 1.4381,
+      "shearX": 8.56
+    },
+    {
+      "name": "shou1",
+      "parent": "xuanwodi",
+      "scaleX": 11.8509,
+      "scaleY": 11.8509
+    },
+    {
+      "name": "shou2",
+      "parent": "xuanwodi",
+      "rotation": 62.43,
+      "scaleX": 11.8509,
+      "scaleY": 11.8509
+    },
+    {
+      "name": "shou3",
+      "parent": "xuanwodi",
+      "rotation": -59.66,
+      "scaleX": 11.8509,
+      "scaleY": 11.8509
+    },
+    {
+      "name": "shou4",
+      "parent": "xuanwodi",
+      "rotation": -111.47,
+      "scaleX": 11.8509,
+      "scaleY": 11.8509
+    },
+    {
+      "name": "shou5",
+      "parent": "xuanwodi",
+      "rotation": 122.03,
+      "scaleX": 11.8509,
+      "scaleY": 11.8509
+    },
+    {
+      "name": "xulilizi8",
+      "parent": "xuanwodi",
+      "scaleX": 6.7758,
+      "scaleY": 6.7758
+    },
+    {
+      "name": "xulilizi9",
+      "parent": "xuanwodi",
+      "rotation": 92.31,
+      "scaleX": 6.7758,
+      "scaleY": 6.7758
+    },
+    {
+      "name": "xulilizi10",
+      "parent": "xuanwodi",
+      "rotation": -87.24,
+      "scaleX": 6.7758,
+      "scaleY": 6.7758
+    },
+    {
+      "name": "xulilizi11",
+      "parent": "xuanwodi",
+      "rotation": -161.53,
+      "scaleX": 6.7758,
+      "scaleY": 6.7758
+    }
+  ],
+  "slots": [
+    {
+      "name": "A_glow_orange_small2",
+      "bone": "xuanwodise",
+      "color": "da5101b5"
+    },
+    {
+      "name": "di_ro",
+      "bone": "xuanwo_di",
+      "color": "ff8900ff",
+      "dark": "ff5300",
+      "blend": "additive"
+    },
+    {
+      "name": "A_rotation_ring",
+      "bone": "ringhuan",
+      "color": "ffee00a1",
+      "blend": "additive"
+    },
+    {
+      "name": "A_rotation06",
+      "bone": "huan2",
+      "color": "ffc500be",
+      "dark": "ff3b00",
+      "blend": "additive"
+    },
+    {
+      "name": "A_juji15",
+      "bone": "shou1",
+      "color": "00000000"
+    },
+    {
+      "name": "A_juji16",
+      "bone": "shou2",
+      "color": "00000000"
+    },
+    {
+      "name": "A_juji17",
+      "bone": "shou3",
+      "color": "00000000"
+    },
+    {
+      "name": "A_juji18",
+      "bone": "shou4",
+      "color": "00000000"
+    },
+    {
+      "name": "A_juji19",
+      "bone": "shou5",
+      "color": "00000000"
+    },
+    {
+      "name": "A_green_lizi_8",
+      "bone": "xulilizi8",
+      "color": "ffffff1a",
+      "blend": "additive"
+    },
+    {
+      "name": "A_green_lizi_9",
+      "bone": "xulilizi9",
+      "color": "ffffff1a",
+      "blend": "additive"
+    },
+    {
+      "name": "A_green_lizi_10",
+      "bone": "xulilizi10",
+      "color": "ffffff1a",
+      "blend": "additive"
+    },
+    {
+      "name": "A_green_lizi_11",
+      "bone": "xulilizi11",
+      "color": "ffffff1a",
+      "blend": "additive"
+    },
+    {
+      "name": "A_wenli_wave_5",
+      "bone": "xishou1",
+      "color": "291600ff"
+    },
+    {
+      "name": "A_wenli_wave_6",
+      "bone": "xishou2",
+      "color": "291600ff"
+    },
+    {
+      "name": "A_wenli_wave_8",
+      "bone": "xishou4",
+      "color": "291600ff"
+    },
+    {
+      "name": "A_wenli_wave_9",
+      "bone": "xishou5",
+      "color": "291600ff"
+    },
+    {
+      "name": "A_wenli_wave_7",
+      "bone": "xishou3",
+      "color": "291600ff"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "A_rotation06": {
+          "A_rotation06": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "A_glow_orange_small2": {
+          "A_glow_orange_small": {
+            "width": 64,
+            "height": 64
+          }
+        },
+        "A_rotation_ring": {
+          "A_rotation_ring": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "A_wenli_wave_5": {
+          "A_wenli_wave_00000": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0.75,
+              1,
+              0.5,
+              1,
+              0.25,
+              1,
+              0,
+              1,
+              0,
+              0.75,
+              0,
+              0.5,
+              0,
+              0.25,
+              0,
+              0,
+              0.25,
+              0,
+              0.5,
+              0,
+              0.75,
+              0,
+              1,
+              0,
+              1,
+              0.25,
+              1,
+              0.5,
+              1,
+              0.75,
+              0.75,
+              0.75,
+              0.5,
+              0.75,
+              0.25,
+              0.75,
+              0.75,
+              0.5,
+              0.5,
+              0.5,
+              0.25,
+              0.5,
+              0.75,
+              0.25,
+              0.5,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "triangles": [
+              0,
+              1,
+              15,
+              1,
+              16,
+              15,
+              15,
+              16,
+              14,
+              16,
+              19,
+              14,
+              14,
+              19,
+              13,
+              19,
+              22,
+              13,
+              13,
+              22,
+              12,
+              22,
+              11,
+              12,
+              1,
+              2,
+              16,
+              2,
+              17,
+              16,
+              16,
+              17,
+              19,
+              17,
+              20,
+              19,
+              19,
+              20,
+              22,
+              20,
+              23,
+              22,
+              22,
+              23,
+              11,
+              23,
+              10,
+              11,
+              2,
+              3,
+              17,
+              3,
+              18,
+              17,
+              17,
+              18,
+              20,
+              18,
+              21,
+              20,
+              20,
+              21,
+              23,
+              21,
+              24,
+              23,
+              23,
+              24,
+              10,
+              24,
+              9,
+              10,
+              3,
+              4,
+              18,
+              4,
+              5,
+              18,
+              18,
+              5,
+              21,
+              5,
+              6,
+              21,
+              21,
+              6,
+              24,
+              6,
+              7,
+              24,
+              24,
+              7,
+              9,
+              7,
+              8,
+              9
+            ],
+            "vertices": [
+              749.2,
+              315.25,
+              770.37,
+              172.66,
+              778.51,
+              6.76,
+              754.94,
+              -183.67,
+              740.95,
+              -349.57,
+              547.3,
+              -255.57,
+              329.34,
+              -208.72,
+              122.25,
+              -225.68,
+              5.39,
+              -151.46,
+              -37.67,
+              -45.22,
+              -39.61,
+              -15.29,
+              -32.65,
+              12.15,
+              11.35,
+              104.42,
+              150.78,
+              153.48,
+              347.82,
+              205.47,
+              548.42,
+              256.21,
+              622.93,
+              176.58,
+              600.44,
+              4.27,
+              616.04,
+              -177.22,
+              297.91,
+              89.61,
+              257.87,
+              -19.75,
+              291.75,
+              -114.18,
+              23.05,
+              16.43,
+              -3.12,
+              -23.75,
+              24.07,
+              -74.73
+            ],
+            "hull": 16,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              6,
+              8,
+              8,
+              10,
+              10,
+              12,
+              12,
+              14,
+              14,
+              16,
+              16,
+              18,
+              18,
+              20,
+              20,
+              22,
+              22,
+              24,
+              24,
+              26,
+              26,
+              28,
+              28,
+              30,
+              30,
+              0
+            ],
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_1": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00001",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_2": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00002",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_3": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00003",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_4": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00004",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_5": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00005",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_6": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00006",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_7": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00007",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_8": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00008",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_9": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00009",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_10": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00010",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_11": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00011",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_12": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00012",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_13": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00013",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_14": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00014",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_15": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00015",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_16": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00016",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_17": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00017",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_18": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00018",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_19": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00019",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          }
+        },
+        "A_wenli_wave_6": {
+          "A_wenli_wave_00000": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0.75,
+              1,
+              0.5,
+              1,
+              0.25,
+              1,
+              0,
+              1,
+              0,
+              0.75,
+              0,
+              0.5,
+              0,
+              0.25,
+              0,
+              0,
+              0.25,
+              0,
+              0.5,
+              0,
+              0.75,
+              0,
+              1,
+              0,
+              1,
+              0.25,
+              1,
+              0.5,
+              1,
+              0.75,
+              0.75,
+              0.75,
+              0.5,
+              0.75,
+              0.25,
+              0.75,
+              0.75,
+              0.5,
+              0.5,
+              0.5,
+              0.25,
+              0.5,
+              0.75,
+              0.25,
+              0.5,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "triangles": [
+              0,
+              1,
+              15,
+              1,
+              16,
+              15,
+              15,
+              16,
+              14,
+              16,
+              19,
+              14,
+              14,
+              19,
+              13,
+              19,
+              22,
+              13,
+              13,
+              22,
+              12,
+              22,
+              11,
+              12,
+              1,
+              2,
+              16,
+              2,
+              17,
+              16,
+              16,
+              17,
+              19,
+              17,
+              20,
+              19,
+              19,
+              20,
+              22,
+              20,
+              23,
+              22,
+              22,
+              23,
+              11,
+              23,
+              10,
+              11,
+              2,
+              3,
+              17,
+              3,
+              18,
+              17,
+              17,
+              18,
+              20,
+              18,
+              21,
+              20,
+              20,
+              21,
+              23,
+              21,
+              24,
+              23,
+              23,
+              24,
+              10,
+              24,
+              9,
+              10,
+              3,
+              4,
+              18,
+              4,
+              5,
+              18,
+              18,
+              5,
+              21,
+              5,
+              6,
+              21,
+              21,
+              6,
+              24,
+              6,
+              7,
+              24,
+              24,
+              7,
+              9,
+              7,
+              8,
+              9
+            ],
+            "vertices": [
+              821.02,
+              379.81,
+              817.75,
+              204.97,
+              808.35,
+              15.88,
+              768.6,
+              -186.52,
+              741.4,
+              -349.67,
+              561.42,
+              -258.46,
+              332.66,
+              -194.98,
+              126.67,
+              -226.76,
+              32.42,
+              -158.13,
+              -27.03,
+              -70.5,
+              -45.61,
+              -17.46,
+              -31.09,
+              16.2,
+              20.38,
+              105.4,
+              149.3,
+              144.55,
+              332.91,
+              156.17,
+              572.2,
+              181.53,
+              663.82,
+              139.4,
+              638.69,
+              -33.4,
+              639.06,
+              -181.68,
+              289.06,
+              75.64,
+              257.19,
+              -13.72,
+              294.22,
+              -96.09,
+              82.75,
+              25.86,
+              55.2,
+              -28.72,
+              63.27,
+              -86.92
+            ],
+            "hull": 16,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              6,
+              8,
+              8,
+              10,
+              10,
+              12,
+              12,
+              14,
+              14,
+              16,
+              16,
+              18,
+              18,
+              20,
+              20,
+              22,
+              22,
+              24,
+              24,
+              26,
+              26,
+              28,
+              28,
+              30,
+              30,
+              0
+            ],
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_1": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00001",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_2": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00002",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_3": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00003",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_4": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00004",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_5": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00005",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_6": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00006",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_7": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00007",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_8": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00008",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_9": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00009",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_10": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00010",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_11": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00011",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_12": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00012",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_13": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00013",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_14": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00014",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_15": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00015",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_16": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00016",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_17": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00017",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_18": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00018",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_19": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00019",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          }
+        },
+        "A_wenli_wave_7": {
+          "A_wenli_wave_00000": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0.75,
+              1,
+              0.5,
+              1,
+              0.25,
+              1,
+              0,
+              1,
+              0,
+              0.75,
+              0,
+              0.5,
+              0,
+              0.25,
+              0,
+              0,
+              0.25,
+              0,
+              0.5,
+              0,
+              0.75,
+              0,
+              1,
+              0,
+              1,
+              0.25,
+              1,
+              0.5,
+              1,
+              0.75,
+              0.75,
+              0.75,
+              0.5,
+              0.75,
+              0.25,
+              0.75,
+              0.75,
+              0.5,
+              0.5,
+              0.5,
+              0.25,
+              0.5,
+              0.75,
+              0.25,
+              0.5,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "triangles": [
+              0,
+              1,
+              15,
+              1,
+              16,
+              15,
+              15,
+              16,
+              14,
+              16,
+              19,
+              14,
+              14,
+              19,
+              13,
+              19,
+              22,
+              13,
+              13,
+              22,
+              12,
+              22,
+              11,
+              12,
+              1,
+              2,
+              16,
+              2,
+              17,
+              16,
+              16,
+              17,
+              19,
+              17,
+              20,
+              19,
+              19,
+              20,
+              22,
+              20,
+              23,
+              22,
+              22,
+              23,
+              11,
+              23,
+              10,
+              11,
+              2,
+              3,
+              17,
+              3,
+              18,
+              17,
+              17,
+              18,
+              20,
+              18,
+              21,
+              20,
+              20,
+              21,
+              23,
+              21,
+              24,
+              23,
+              23,
+              24,
+              10,
+              24,
+              9,
+              10,
+              3,
+              4,
+              18,
+              4,
+              5,
+              18,
+              18,
+              5,
+              21,
+              5,
+              6,
+              21,
+              21,
+              6,
+              24,
+              6,
+              7,
+              24,
+              24,
+              7,
+              9,
+              7,
+              8,
+              9
+            ],
+            "vertices": [
+              821.02,
+              379.81,
+              817.75,
+              204.97,
+              808.35,
+              15.88,
+              768.6,
+              -186.52,
+              741.4,
+              -349.67,
+              561.56,
+              -269.63,
+              332.94,
+              -217.33,
+              125.99,
+              -163.4,
+              32.85,
+              -129.12,
+              -24.47,
+              -67.92,
+              -45.58,
+              -19.86,
+              -30.32,
+              9.06,
+              26.69,
+              72.08,
+              149.47,
+              130.59,
+              300.32,
+              169.76,
+              534.99,
+              210.43,
+              657.88,
+              144.02,
+              638.69,
+              -33.4,
+              639.07,
+              -182.51,
+              285.24,
+              80.04,
+              249.5,
+              -5.14,
+              257.36,
+              -94.68,
+              84.51,
+              14.12,
+              54.91,
+              -28.32,
+              73.4,
+              -73.93
+            ],
+            "hull": 16,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              6,
+              8,
+              8,
+              10,
+              10,
+              12,
+              12,
+              14,
+              14,
+              16,
+              16,
+              18,
+              18,
+              20,
+              20,
+              22,
+              22,
+              24,
+              24,
+              26,
+              26,
+              28,
+              28,
+              30,
+              30,
+              0
+            ],
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_1": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00001",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_2": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00002",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_3": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00003",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_4": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00004",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_5": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00005",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_6": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00006",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_7": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00007",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_8": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00008",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_9": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00009",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_10": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00010",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_11": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00011",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_12": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00012",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_13": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00013",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_14": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00014",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_15": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00015",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_16": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00016",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_17": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00017",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_18": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00018",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_19": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00019",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          }
+        },
+        "A_wenli_wave_8": {
+          "A_wenli_wave_00000": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0.75,
+              1,
+              0.5,
+              1,
+              0.25,
+              1,
+              0,
+              1,
+              0,
+              0.75,
+              0,
+              0.5,
+              0,
+              0.25,
+              0,
+              0,
+              0.25,
+              0,
+              0.5,
+              0,
+              0.75,
+              0,
+              1,
+              0,
+              1,
+              0.25,
+              1,
+              0.5,
+              1,
+              0.75,
+              0.75,
+              0.75,
+              0.5,
+              0.75,
+              0.25,
+              0.75,
+              0.75,
+              0.5,
+              0.5,
+              0.5,
+              0.25,
+              0.5,
+              0.75,
+              0.25,
+              0.5,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "triangles": [
+              0,
+              1,
+              15,
+              1,
+              16,
+              15,
+              15,
+              16,
+              14,
+              16,
+              19,
+              14,
+              14,
+              19,
+              13,
+              19,
+              22,
+              13,
+              13,
+              22,
+              12,
+              22,
+              11,
+              12,
+              1,
+              2,
+              16,
+              2,
+              17,
+              16,
+              16,
+              17,
+              19,
+              17,
+              20,
+              19,
+              19,
+              20,
+              22,
+              20,
+              23,
+              22,
+              22,
+              23,
+              11,
+              23,
+              10,
+              11,
+              2,
+              3,
+              17,
+              3,
+              18,
+              17,
+              17,
+              18,
+              20,
+              18,
+              21,
+              20,
+              20,
+              21,
+              23,
+              21,
+              24,
+              23,
+              23,
+              24,
+              10,
+              24,
+              9,
+              10,
+              3,
+              4,
+              18,
+              4,
+              5,
+              18,
+              18,
+              5,
+              21,
+              5,
+              6,
+              21,
+              21,
+              6,
+              24,
+              6,
+              7,
+              24,
+              24,
+              7,
+              9,
+              7,
+              8,
+              9
+            ],
+            "vertices": [
+              821.02,
+              379.81,
+              817.75,
+              204.97,
+              808.35,
+              15.88,
+              768.6,
+              -186.52,
+              741.4,
+              -349.67,
+              561.42,
+              -258.46,
+              332.66,
+              -194.98,
+              126.67,
+              -226.76,
+              32.42,
+              -158.13,
+              -27.03,
+              -70.5,
+              -45.61,
+              -17.46,
+              -31.09,
+              16.2,
+              20.38,
+              105.4,
+              149.3,
+              144.55,
+              332.91,
+              156.17,
+              572.2,
+              181.53,
+              663.82,
+              139.4,
+              638.69,
+              -33.4,
+              639.06,
+              -181.68,
+              289.06,
+              75.64,
+              257.19,
+              -13.72,
+              294.22,
+              -96.09,
+              82.75,
+              25.86,
+              55.2,
+              -28.72,
+              63.27,
+              -86.92
+            ],
+            "hull": 16,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              6,
+              8,
+              8,
+              10,
+              10,
+              12,
+              12,
+              14,
+              14,
+              16,
+              16,
+              18,
+              18,
+              20,
+              20,
+              22,
+              22,
+              24,
+              24,
+              26,
+              26,
+              28,
+              28,
+              30,
+              30,
+              0
+            ],
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_1": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00001",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_2": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00002",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_3": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00003",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_4": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00004",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_5": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00005",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_6": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00006",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_7": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00007",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_8": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00008",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_9": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00009",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_10": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00010",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_11": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00011",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_12": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00012",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_13": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00013",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_14": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00014",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_15": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00015",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_16": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00016",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_17": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00017",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_18": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00018",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_19": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00019",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          }
+        },
+        "A_wenli_wave_9": {
+          "A_wenli_wave_00000": {
+            "type": "mesh",
+            "uvs": [
+              1,
+              1,
+              0.75,
+              1,
+              0.5,
+              1,
+              0.25,
+              1,
+              0,
+              1,
+              0,
+              0.75,
+              0,
+              0.5,
+              0,
+              0.25,
+              0,
+              0,
+              0.25,
+              0,
+              0.5,
+              0,
+              0.75,
+              0,
+              1,
+              0,
+              1,
+              0.25,
+              1,
+              0.5,
+              1,
+              0.75,
+              0.75,
+              0.75,
+              0.5,
+              0.75,
+              0.25,
+              0.75,
+              0.75,
+              0.5,
+              0.5,
+              0.5,
+              0.25,
+              0.5,
+              0.75,
+              0.25,
+              0.5,
+              0.25,
+              0.25,
+              0.25
+            ],
+            "triangles": [
+              0,
+              1,
+              15,
+              1,
+              16,
+              15,
+              15,
+              16,
+              14,
+              16,
+              19,
+              14,
+              14,
+              19,
+              13,
+              19,
+              22,
+              13,
+              13,
+              22,
+              12,
+              22,
+              11,
+              12,
+              1,
+              2,
+              16,
+              2,
+              17,
+              16,
+              16,
+              17,
+              19,
+              17,
+              20,
+              19,
+              19,
+              20,
+              22,
+              20,
+              23,
+              22,
+              22,
+              23,
+              11,
+              23,
+              10,
+              11,
+              2,
+              3,
+              17,
+              3,
+              18,
+              17,
+              17,
+              18,
+              20,
+              18,
+              21,
+              20,
+              20,
+              21,
+              23,
+              21,
+              24,
+              23,
+              23,
+              24,
+              10,
+              24,
+              9,
+              10,
+              3,
+              4,
+              18,
+              4,
+              5,
+              18,
+              18,
+              5,
+              21,
+              5,
+              6,
+              21,
+              21,
+              6,
+              24,
+              6,
+              7,
+              24,
+              24,
+              7,
+              9,
+              7,
+              8,
+              9
+            ],
+            "vertices": [
+              821.02,
+              379.81,
+              817.75,
+              204.97,
+              808.35,
+              15.88,
+              768.6,
+              -186.52,
+              741.4,
+              -349.67,
+              561.42,
+              -258.46,
+              332.66,
+              -194.98,
+              126.67,
+              -226.76,
+              32.42,
+              -158.13,
+              -27.03,
+              -70.5,
+              -45.61,
+              -17.46,
+              -31.09,
+              16.2,
+              20.38,
+              105.4,
+              149.3,
+              144.55,
+              332.91,
+              156.17,
+              572.2,
+              181.53,
+              663.82,
+              139.4,
+              638.69,
+              -33.4,
+              639.06,
+              -181.68,
+              289.06,
+              75.64,
+              257.19,
+              -13.72,
+              294.22,
+              -96.09,
+              82.75,
+              25.86,
+              55.2,
+              -28.72,
+              63.27,
+              -86.92
+            ],
+            "hull": 16,
+            "edges": [
+              0,
+              2,
+              2,
+              4,
+              4,
+              6,
+              6,
+              8,
+              8,
+              10,
+              10,
+              12,
+              12,
+              14,
+              14,
+              16,
+              16,
+              18,
+              18,
+              20,
+              20,
+              22,
+              22,
+              24,
+              24,
+              26,
+              26,
+              28,
+              28,
+              30,
+              30,
+              0
+            ],
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_1": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00001",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_2": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00002",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_3": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00003",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_4": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00004",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_5": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00005",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_6": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00006",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_7": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00007",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_8": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00008",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_9": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00009",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_10": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00010",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_11": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00011",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_12": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00012",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_13": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00013",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_14": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00014",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_15": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00015",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_16": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00016",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_17": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00017",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_18": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00018",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          },
+          "A_wenli_wave_19": {
+            "type": "linkedmesh",
+            "path": "A_wenli_wave_00019",
+            "parent": "A_wenli_wave_00000",
+            "width": 64,
+            "height": 64
+          }
+        },
+        "A_green_lizi_10": {
+          "A_green_lizi_00000": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00001": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00002": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00003": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00004": {
+            "width": 223,
+            "height": 218
+          }
+        },
+        "A_green_lizi_11": {
+          "A_green_lizi_00000": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00001": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00002": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00003": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00004": {
+            "width": 223,
+            "height": 218
+          }
+        },
+        "A_green_lizi_8": {
+          "A_green_lizi_00000": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00001": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00002": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00003": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00004": {
+            "width": 223,
+            "height": 218
+          }
+        },
+        "A_green_lizi_9": {
+          "A_green_lizi_00000": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00001": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00002": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00003": {
+            "width": 223,
+            "height": 218
+          },
+          "A_green_lizi_00004": {
+            "width": 223,
+            "height": 218
+          }
+        },
+        "A_juji15": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "A_juji16": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "A_juji17": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "A_juji18": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "A_juji19": {
+          "A_juji": {
+            "width": 256,
+            "height": 256
+          }
+        },
+        "di_ro": {
+          "A_rotation07": {
+            "width": 512,
+            "height": 512
+          }
+        }
+      }
+    }
+  ],
+  "events": {
+    "hit": {},
+    "hit_num3": {},
+    "shake_point": {}
+  },
+  "animations": {
+    "action1": {
+      "slots": {
+        "A_wenli_wave_8": {
+          "color": [
+            {
+              "time": 1.2,
+              "color": "291600ff"
+            },
+            {
+              "time": 1.6,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.1,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.2,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.3,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 0.4,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 0.5,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 0.6,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.7,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.8,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.8333,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.9,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 1,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 1.0333,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 1.1,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 1.2,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 1.3,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 1.4,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 1.4333,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 1.4667,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 1.5,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 1.5333,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 1.5667,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 1.6,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 1.6333,
+              "name": null
+            }
+          ]
+        },
+        "A_wenli_wave_6": {
+          "color": [
+            {
+              "time": 1.2,
+              "color": "291600ff"
+            },
+            {
+              "time": 1.6,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.1,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.2,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.3,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 0.4,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 0.5,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 0.6,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.7,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.8,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.8333,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.9,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 1,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 1.0333,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 1.1,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 1.2,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 1.3,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 1.4,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 1.4333,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 1.4667,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 1.5,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 1.5333,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 1.5667,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 1.6,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 1.6333,
+              "name": null
+            }
+          ]
+        },
+        "A_wenli_wave_7": {
+          "color": [
+            {
+              "time": 1.2,
+              "color": "291600ff"
+            },
+            {
+              "time": 1.6,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.1,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.2,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.3,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 0.4,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 0.5,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 0.6,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.7,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.8,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.8333,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.9,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 1,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 1.0333,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 1.1,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 1.2,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 1.3,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 1.4,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 1.4333,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 1.4667,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 1.5,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 1.5333,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 1.5667,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 1.6,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 1.6333,
+              "name": null
+            }
+          ]
+        },
+        "A_wenli_wave_5": {
+          "color": [
+            {
+              "time": 1.2,
+              "color": "291600ff"
+            },
+            {
+              "time": 1.6,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.1,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.2,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.3,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 0.4,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 0.5,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 0.6,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.7,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.8,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.8333,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.9,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 1,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 1.0333,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 1.1,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 1.2,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 1.3,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 1.4,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 1.4333,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 1.4667,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 1.5,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 1.5333,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 1.5667,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 1.6,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 1.6333,
+              "name": null
+            }
+          ]
+        },
+        "A_wenli_wave_9": {
+          "color": [
+            {
+              "time": 1.2,
+              "color": "291600ff"
+            },
+            {
+              "time": 1.6,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.0333,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.0667,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.1,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.1333,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.1667,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.2,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.2333,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.2667,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.3,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 0.3333,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 0.3667,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 0.4,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 0.4333,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 0.4667,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 0.5,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 0.5333,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 0.5667,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 0.6,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 0.6667,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 0.7,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 0.8,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 0.8333,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 0.9,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 0.9333,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_wenli_wave_9"
+            },
+            {
+              "time": 1,
+              "name": "A_wenli_wave_10"
+            },
+            {
+              "time": 1.0333,
+              "name": "A_wenli_wave_11"
+            },
+            {
+              "time": 1.0667,
+              "name": "A_wenli_wave_12"
+            },
+            {
+              "time": 1.1,
+              "name": "A_wenli_wave_13"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_wenli_wave_14"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_wenli_wave_15"
+            },
+            {
+              "time": 1.2,
+              "name": "A_wenli_wave_16"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_wenli_wave_17"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_wenli_wave_18"
+            },
+            {
+              "time": 1.3,
+              "name": "A_wenli_wave_19"
+            },
+            {
+              "time": 1.3333,
+              "name": "A_wenli_wave_00000"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_wenli_wave_1"
+            },
+            {
+              "time": 1.4,
+              "name": "A_wenli_wave_2"
+            },
+            {
+              "time": 1.4333,
+              "name": "A_wenli_wave_3"
+            },
+            {
+              "time": 1.4667,
+              "name": "A_wenli_wave_4"
+            },
+            {
+              "time": 1.5,
+              "name": "A_wenli_wave_5"
+            },
+            {
+              "time": 1.5333,
+              "name": "A_wenli_wave_6"
+            },
+            {
+              "time": 1.5667,
+              "name": "A_wenli_wave_7"
+            },
+            {
+              "time": 1.6,
+              "name": "A_wenli_wave_8"
+            },
+            {
+              "time": 1.6333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "xuanwodi": {
+          "scale": [
+            {},
+            {
+              "time": 0.1333,
+              "x": 5.209,
+              "y": 5.209
+            },
+            {
+              "time": 0.3333,
+              "x": 6.165,
+              "y": 6.165
+            }
+          ]
+        }
+      }
+    },
+    "action2": {
+      "slots": {
+        "A_juji16": {
+          "color": [
+            {
+              "time": 0.3,
+              "color": "00000000"
+            },
+            {
+              "time": 0.5,
+              "color": "000000ff"
+            },
+            {
+              "time": 0.7,
+              "color": "000000f8"
+            },
+            {
+              "time": 0.9,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.3,
+              "name": "A_juji"
+            }
+          ]
+        },
+        "A_juji18": {
+          "color": [
+            {
+              "time": 0.7,
+              "color": "00000000"
+            },
+            {
+              "time": 0.9,
+              "color": "000000ff"
+            },
+            {
+              "time": 1.1,
+              "color": "000000f8"
+            },
+            {
+              "time": 1.3,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.7,
+              "name": "A_juji"
+            }
+          ]
+        },
+        "di_ro": {
+          "twoColor": [
+            {
+              "time": 1.0333,
+              "light": "ff8900ff",
+              "dark": "ff5300"
+            },
+            {
+              "time": 1.5333,
+              "light": "ff710000",
+              "dark": "ff5300"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_rotation07"
+            }
+          ]
+        },
+        "A_juji19": {
+          "color": [
+            {
+              "time": 0.9,
+              "color": "00000000"
+            },
+            {
+              "time": 1.1,
+              "color": "000000ff"
+            },
+            {
+              "time": 1.3,
+              "color": "000000f8"
+            },
+            {
+              "time": 1.5,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.9,
+              "name": "A_juji"
+            }
+          ]
+        },
+        "A_juji15": {
+          "color": [
+            {
+              "time": 0.1,
+              "color": "00000000"
+            },
+            {
+              "time": 0.3,
+              "color": "000000ff"
+            },
+            {
+              "time": 0.5,
+              "color": "000000f8"
+            },
+            {
+              "time": 0.7,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.1,
+              "name": "A_juji"
+            }
+          ]
+        },
+        "A_glow_orange_small2": {
+          "color": [
+            {
+              "color": "da5101b5"
+            },
+            {
+              "time": 0.1333,
+              "color": "da9201b4",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0333,
+              "color": "da9201b4"
+            },
+            {
+              "time": 1.7,
+              "color": "da500100"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_glow_orange_small"
+            },
+            {
+              "time": 1.7,
+              "name": null
+            }
+          ]
+        },
+        "A_rotation06": {
+          "twoColor": [
+            {
+              "light": "ffc500be",
+              "dark": "ff3b00"
+            },
+            {
+              "time": 0.2,
+              "light": "ffc500ff",
+              "dark": "ff3b00"
+            },
+            {
+              "time": 0.3667,
+              "light": "ffc5007e",
+              "dark": "ff3b00",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0333,
+              "light": "ffc5007e",
+              "dark": "ff3b00"
+            },
+            {
+              "time": 1.5333,
+              "light": "ffc50000",
+              "dark": "ff3b00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_rotation06"
+            },
+            {
+              "time": 1.5333,
+              "name": null
+            }
+          ]
+        },
+        "A_green_lizi_9": {
+          "color": [
+            {
+              "time": 0.4333,
+              "color": "ffffff1a"
+            },
+            {
+              "time": 0.6333,
+              "color": "fffffff3",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.8667,
+              "color": "fffffff3"
+            },
+            {
+              "time": 1.1,
+              "color": "ffffff48"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.4333,
+              "name": "A_green_lizi_00000"
+            },
+            {
+              "time": 0.6333,
+              "name": "A_green_lizi_00001"
+            },
+            {
+              "time": 0.7667,
+              "name": "A_green_lizi_00002"
+            },
+            {
+              "time": 0.8667,
+              "name": "A_green_lizi_00003"
+            },
+            {
+              "time": 0.9667,
+              "name": "A_green_lizi_00004"
+            },
+            {
+              "time": 1.1,
+              "name": null
+            }
+          ]
+        },
+        "A_green_lizi_11": {
+          "color": [
+            {
+              "time": 0.9333,
+              "color": "ffffff1a"
+            },
+            {
+              "time": 1.1667,
+              "color": "fffffff3",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.3667,
+              "color": "fffffff3"
+            },
+            {
+              "time": 1.6,
+              "color": "ffffff48"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.9333,
+              "name": "A_green_lizi_00000"
+            },
+            {
+              "time": 1.1667,
+              "name": "A_green_lizi_00001"
+            },
+            {
+              "time": 1.2667,
+              "name": "A_green_lizi_00002"
+            },
+            {
+              "time": 1.3667,
+              "name": "A_green_lizi_00003"
+            },
+            {
+              "time": 1.5,
+              "name": "A_green_lizi_00004"
+            },
+            {
+              "time": 1.6,
+              "name": null
+            }
+          ]
+        },
+        "A_green_lizi_8": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ffffff1a"
+            },
+            {
+              "time": 0.4,
+              "color": "fffffff3",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.6,
+              "color": "fffffff3"
+            },
+            {
+              "time": 0.8333,
+              "color": "ffffff48"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.1667,
+              "name": "A_green_lizi_00000"
+            },
+            {
+              "time": 0.4,
+              "name": "A_green_lizi_00001"
+            },
+            {
+              "time": 0.5,
+              "name": "A_green_lizi_00002"
+            },
+            {
+              "time": 0.6,
+              "name": "A_green_lizi_00003"
+            },
+            {
+              "time": 0.7333,
+              "name": "A_green_lizi_00004"
+            },
+            {
+              "time": 0.8333,
+              "name": null
+            }
+          ]
+        },
+        "A_rotation_ring": {
+          "color": [
+            {
+              "time": 0.2,
+              "color": "ffee00a1"
+            },
+            {
+              "time": 0.3667,
+              "color": "ffee004a",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.0333,
+              "color": "ffee004a"
+            },
+            {
+              "time": 1.5333,
+              "color": "ff9d0000"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "A_rotation_ring"
+            },
+            {
+              "time": 1.5333,
+              "name": null
+            }
+          ]
+        },
+        "A_juji17": {
+          "color": [
+            {
+              "time": 0.5,
+              "color": "00000000"
+            },
+            {
+              "time": 0.7,
+              "color": "000000ff"
+            },
+            {
+              "time": 0.9,
+              "color": "000000f8"
+            },
+            {
+              "time": 1.1,
+              "color": "00000000"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.5,
+              "name": "A_juji"
+            }
+          ]
+        },
+        "A_green_lizi_10": {
+          "color": [
+            {
+              "time": 0.6667,
+              "color": "ffffff1a"
+            },
+            {
+              "time": 0.9,
+              "color": "fffffff3",
+              "curve": "stepped"
+            },
+            {
+              "time": 1.1333,
+              "color": "fffffff3"
+            },
+            {
+              "time": 1.3333,
+              "color": "ffffff48"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.6667,
+              "name": "A_green_lizi_00000"
+            },
+            {
+              "time": 0.9,
+              "name": "A_green_lizi_00001"
+            },
+            {
+              "time": 1,
+              "name": "A_green_lizi_00002"
+            },
+            {
+              "time": 1.1333,
+              "name": "A_green_lizi_00003"
+            },
+            {
+              "time": 1.2333,
+              "name": "A_green_lizi_00004"
+            },
+            {
+              "time": 1.3333,
+              "name": null
+            }
+          ]
+        }
+      },
+      "bones": {
+        "xulilizi8": {
+          "scale": [
+            {
+              "time": 0.1667
+            },
+            {
+              "time": 0.8333,
+              "x": 0.567,
+              "y": 0.567
+            }
+          ]
+        },
+        "xulilizi10": {
+          "scale": [
+            {
+              "time": 0.6667
+            },
+            {
+              "time": 1.3333,
+              "x": 0.567,
+              "y": 0.567
+            }
+          ]
+        },
+        "xulilizi9": {
+          "scale": [
+            {
+              "time": 0.4333
+            },
+            {
+              "time": 1.1,
+              "x": 0.567,
+              "y": 0.567
+            }
+          ]
+        },
+        "shou2": {
+          "scale": [
+            {
+              "time": 0.3
+            },
+            {
+              "time": 0.9,
+              "x": 0.16,
+              "y": 0.16
+            }
+          ]
+        },
+        "shou1": {
+          "scale": [
+            {
+              "time": 0.1
+            },
+            {
+              "time": 0.7,
+              "x": 0.16,
+              "y": 0.16
+            }
+          ]
+        },
+        "ringhuan": {
+          "rotate": [
+            {},
+            {
+              "time": 1.5333,
+              "angle": -85.03
+            }
+          ]
+        },
+        "shou4": {
+          "scale": [
+            {
+              "time": 0.7
+            },
+            {
+              "time": 1.3,
+              "x": 0.16,
+              "y": 0.16
+            }
+          ]
+        },
+        "xulilizi11": {
+          "scale": [
+            {
+              "time": 0.9333
+            },
+            {
+              "time": 1.6,
+              "x": 0.567,
+              "y": 0.567
+            }
+          ]
+        },
+        "huan2": {
+          "rotate": [
+            {},
+            {
+              "time": 1.5333,
+              "angle": -134.72
+            }
+          ]
+        },
+        "xuanwodise": {
+          "scale": [
+            {},
+            {
+              "time": 0.1333,
+              "x": 3.597,
+              "y": 3.597
+            }
+          ]
+        },
+        "xuanwo_di": {
+          "rotate": [
+            {},
+            {
+              "time": 1.5333,
+              "angle": -19.38
+            }
+          ]
+        },
+        "shou3": {
+          "scale": [
+            {
+              "time": 0.5
+            },
+            {
+              "time": 1.1,
+              "x": 0.16,
+              "y": 0.16
+            }
+          ]
+        },
+        "shou5": {
+          "scale": [
+            {
+              "time": 0.9
+            },
+            {
+              "time": 1.5,
+              "x": 0.16,
+              "y": 0.16
+            }
+          ]
+        },
+        "xuanwodi": {
+          "scale": [
+            {},
+            {
+              "time": 0.1333,
+              "x": 5.209,
+              "y": 5.209
+            },
+            {
+              "time": 0.3333,
+              "x": 6.165,
+              "y": 6.165
+            }
+          ]
+        }
+      },
+      "events": [
+        {
+          "name": "hit_num3"
+        },
+        {
+          "time": 0.5,
+          "name": "hit"
+        },
+        {
+          "time": 0.5,
+          "name": "shake_point"
+        },
+        {
+          "time": 0.7,
+          "name": "hit"
+        },
+        {
+          "time": 0.9,
+          "name": "hit"
+        },
+        {
+          "time": 1.1,
+          "name": "hit"
+        }
+      ]
+    }
+  }
+}

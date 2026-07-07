@@ -1,0 +1,195 @@
+{
+  "skeleton": {
+    "hash": "VvzszegONTI8Vu+AIqY9UVyHXw4",
+    "spine": "3.8.75",
+    "images": "./",
+    "audio": ""
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "huahen_15",
+      "parent": "root"
+    }
+  ],
+  "slots": [
+    {
+      "name": "huahen_15",
+      "bone": "huahen_15"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "huahen_15": {
+          "huahen_15": {
+            "width": 235,
+            "height": 234
+          },
+          "huahen_17": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_19": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_20": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_22": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_24": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_26": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_27": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_35": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_37": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_39": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          },
+          "huahen_40": {
+            "y": 0.5,
+            "width": 235,
+            "height": 234
+          }
+        }
+      }
+    }
+  ],
+  "animations": {
+    "action1": {
+      "slots": {
+        "huahen_15": {
+          "attachment": [
+            {
+              "name": "huahen_15"
+            },
+            {
+              "time": 0.0667,
+              "name": "huahen_17"
+            },
+            {
+              "time": 0.1333,
+              "name": "huahen_19"
+            },
+            {
+              "time": 0.2,
+              "name": "huahen_20"
+            }
+          ]
+        }
+      }
+    },
+    "action2": {
+      "slots": {
+        "huahen_15": {
+          "color": [
+            {
+              "time": 0.1667,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "name": "huahen_22"
+            },
+            {
+              "time": 0.0667,
+              "name": "huahen_24"
+            },
+            {
+              "time": 0.1333,
+              "name": "huahen_26"
+            },
+            {
+              "time": 0.2,
+              "name": "huahen_27"
+            }
+          ]
+        }
+      }
+    },
+    "action3": {
+      "slots": {
+        "huahen_15": {
+          "color": [
+            {
+              "color": "ffffff00"
+            },
+            {
+              "time": 0.0333,
+              "color": "ffffffff",
+              "curve": "stepped"
+            },
+            {
+              "time": 0.2,
+              "color": "ffffffff"
+            },
+            {
+              "time": 0.3333,
+              "color": "ffffff00"
+            }
+          ],
+          "attachment": [
+            {
+              "time": 0.0333,
+              "name": "huahen_35"
+            },
+            {
+              "time": 0.1,
+              "name": "huahen_37"
+            },
+            {
+              "time": 0.1667,
+              "name": "huahen_39"
+            },
+            {
+              "time": 0.2333,
+              "name": "huahen_40"
+            },
+            {
+              "time": 0.3333,
+              "name": null
+            }
+          ]
+        }
+      }
+    }
+  }
+}
